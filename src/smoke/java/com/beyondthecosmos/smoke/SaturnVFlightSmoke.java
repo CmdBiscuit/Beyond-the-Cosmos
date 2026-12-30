@@ -79,7 +79,7 @@ final class SaturnVFlightSmoke {
     static final boolean ORBIT = "saturnvorbit".equals(System.getProperty("beyondthecosmos.smoke.only"));
     private static final String NAME = ORBIT ? "saturnvorbit" : "saturnvfly";
     private static final double LOWEST = Double.parseDouble(System.getProperty("beyondthecosmos.smoke.lowest", "108000")), FREE = 1.0E-5,
-            AIM = Double.parseDouble(System.getProperty("beyondthecosmos.smoke.aim", "115000")), LIFT = 0.05, MOST_LIFT = 45;
+            AIM = Double.parseDouble(System.getProperty("beyondthecosmos.smoke.aim", "115000")), LIFT = 0.05, MOST_LIFT = 45, CLIMB_ANGLE = 25, MOST_CLIMB = 75, CLIMB_GAIN = 4, TOP_BURN = 15;
     private static final boolean LEVEL = Boolean.getBoolean("beyondthecosmos.smoke.level");
     private static final boolean BURN_THROUGH = Boolean.getBoolean("beyondthecosmos.smoke.burnThrough");
     private static final String POWER = System.getProperty("beyondthecosmos.smoke.power", "3.0"),
@@ -259,14 +259,17 @@ final class SaturnVFlightSmoke {
             case 0 -> {
                 if (ticks == 2) tap(RocketControlClient.HOLD_KEYS.get(ControlPanelBlockEntity.HOLD_STEADY));
                 if (space && !Double.isNaN(height)) {
-                    if (!BURN_THROUGH) tap(RocketControlClient.THROTTLE_CUT);
                     crossingHighest = highest;
                     part(1, String.format(Locale.ROOT, "crossed into space %.0f up: %.0f b/s in Earth's world (%+.0f up), %.0f in space (%+.0f up; Earth's turning %.0f); the orbit %.0f by %.0f: %s; in Earth's world its highest point was last %.0f on the instruments (%s), %.0f on the map",
-                            height, earthSpeed, earthUp, orbitSpeed, climb, earthTurning, highest, lowest, BURN_THROUGH ? "the throttle kept full" : "X", hudHighest, hudOrbit, mapHighest));
+                            height, earthSpeed, earthUp, orbitSpeed, climb, earthTurning, highest, lowest, "the throttle kept full", hudHighest, hudOrbit, mapHighest));
                 }
             }
             case 1 -> {
-                if (density <= FREE || climb < 0)
+                steer(pitchAngle, pitchRate, RocketControlClient.PITCH_UP, RocketControlClient.PITCH_DOWN);
+                steer(rollAngle, rollRate, RocketControlClient.ROLL_RIGHT, RocketControlClient.ROLL_LEFT);
+                boolean high = highest >= AIM;
+                if (!BURN_THROUGH && high && RocketControlClient.throttle() > 0.05f && !TAPPED.containsKey(RocketControlClient.THROTTLE_CUT)) tap(RocketControlClient.THROTTLE_CUT);
+                if (density <= FREE && (BURN_THROUGH || high && toHighest < TOP_BURN) || climb < 0)
                     part(2, String.format(Locale.ROOT, "out of the air (%.1e) %.0f up, %+.0f b/s up: the nose over onto the horizon to the east; the orbit %.0f by %.0f",
                             density, height, climb, highest, lowest));
             }
@@ -850,7 +853,7 @@ final class SaturnVFlightSmoke {
         elevation = Math.toDegrees(Math.asin(Mth.clamp(nose.dot(up), -1, 1)));
         double across = Math.sqrt(Math.max(0, u.lengthSqr() - vr * vr)), pull = Math.max(0, mu / (rr * rr) - across * across / rr);
         double lift = h < AIM ? LIFT * (Math.sqrt(2 * pull * (AIM - h)) - vr) : pull + LIFT * (-(h - AIM) / 20 - vr);
-        elevationWant = full > 0 && !LEVEL ? Math.toDegrees(Math.asin(Mth.clamp(lift / full, 0, Math.sin(Math.toRadians(MOST_LIFT))))) : 0;
+        elevationWant = part < 2 ? climbAngle(pull) : full > 0 && !LEVEL ? Math.toDegrees(Math.asin(Mth.clamp(lift / full, 0, Math.sin(Math.toRadians(MOST_LIFT))))) : 0;
         double wanted = Math.toRadians(elevationWant);
         Vector3d aim = new Vector3d(east).mul(Math.cos(wanted)).fma(Math.sin(wanted), up);
         Vector3d turn = new Vector3d(nose).cross(aim);
@@ -863,6 +866,10 @@ final class SaturnVFlightSmoke {
         rollAngle = turn.dot(forward);
         pitchRate = spin.dot(right);
         rollRate = spin.dot(forward);
+    }
+
+    private static double climbAngle(double pull) {
+        return full > 0 ? Math.clamp(Math.toDegrees(Math.asin(Math.min((pull + CLIMB_GAIN) / full, 1))), CLIMB_ANGLE, MOST_CLIMB) : CLIMB_ANGLE;
     }
 
     private static void begin() {

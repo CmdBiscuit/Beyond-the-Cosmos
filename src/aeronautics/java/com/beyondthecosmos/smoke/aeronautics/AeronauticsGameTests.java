@@ -195,11 +195,18 @@ public final class AeronauticsGameTests {
     }
     @GameTest(template = "empty", timeoutTicks = 1200)
     public static void a_craft_climbing_past_earths_edge_crosses_into_space(GameTestHelper helper) {
+        climbOut(helper, CelestialBodies.EARTH, new BlockPos(-46000, 40, -40000));
+    }
+
+    @GameTest(template = "empty", timeoutTicks = 1200)
+    public static void a_craft_climbing_past_the_moons_edge_crosses_into_space(GameTestHelper helper) {
+        climbOut(helper, CelestialBodies.MOON, new BlockPos(-6000, 300, -4000));
+    }
+
+    private static void climbOut(GameTestHelper helper, CelestialBody body, BlockPos pad) {
         var server = helper.getLevel().getServer();
-        var earth = helper.getLevel();
+        var earth = server.getLevel(body.surfaceDimension());
         var space = server.getLevel(CelestialBodies.SPACE);
-        var body = CelestialBodies.EARTH;
-        var pad = new BlockPos(-46000, 40, -40000);
         earth.setChunkForced(pad.getX() >> 4, pad.getZ() >> 4, true);
         UUID[] id = new UUID[1];
         double[] climbing = new double[1];
@@ -231,19 +238,19 @@ public final class AeronauticsGameTests {
             Vec3 at = new Vec3(above.logicalPose().position().x(), above.logicalPose().position().y(), above.logicalPose().position().z());
             Vec3 launch = body.launchPosition(pad.getX() + 1.5, pad.getZ() + 1.5, time);
             var frame = body.frameAt(pad.getX() + 1.5, pad.getZ() + 1.5, time);
-            Vec3 expected = body.motionToSpace(new Vec3(0, climbing[0] / 20, 0), at, frame, time, 0).scale(20);
+            Vec3 expected = frame.toSpace(new Vec3(0, climbing[0], 0)).add(body.pointVelocity(at, time).scale(20));
             var v = above.latestLinearVelocity;
             Vec3 speed = new Vec3(v.x, v.y, v.z);
             double angle = new Quaterniond(above.logicalPose().orientation()).difference(frame.rotation(), new Quaterniond()).angle();
             double turned = Math.toDegrees(Math.min(angle, 2 * Math.PI - angle));
             try {
-                System.out.println(String.format(Locale.ROOT, "COSMOS_TEST: craft crossing up: arrived %.2f space blocks from over its pad,"
+                System.out.println(String.format(Locale.ROOT, "COSMOS_TEST: craft crossing up from " + body.id() + ": arrived %.2f space blocks from over its pad,"
                         + " moving %s (expected %s), turned %.2f degrees from the crossing's turn", at.distanceTo(launch), speed, expected, turned));
                 helper.assertTrue(CraftCrossing.crossings > crossings[0], "The craft must have crossed by itself");
-                double since = 2 * expected.subtract(body.pointVelocity(at, time).scale(20)).length() / 20;
+                double since = climbing[0] / 20 * (1 / body.surfaceScale() + 1);
                 helper.assertTrue(at.distanceTo(launch) < 1 + since, "The craft must arrive over the point below it: " + at.distanceTo(launch) + " space blocks off");
                 helper.assertTrue(speed.distanceTo(expected) < 0.05 * expected.length() + 1.0,
-                        "The craft must keep its speed, turned and scaled into space, with the ground's own motion: " + speed + " against " + expected);
+                        "The craft must keep its speed, turned into space, with the ground's own motion: " + speed + " against " + expected);
                 helper.assertTrue(turned < 1, "The craft must be turned as the crossing turns directions: " + turned + " degrees off");
             } finally {
                 remove(above);

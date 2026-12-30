@@ -17,7 +17,7 @@ public record TrueMotion(Vec3 at, Vec3 velocity) {
         var body = found.get();
         Vec3 place = body.spacePosition(at, time);
         var frame = body.frameAt(at.x, at.z, time);
-        return new TrueMotion(place, body.motionToSpace(velocity.scale(1 / 20.0), place, frame, time, 0).scale(20));
+        return new TrueMotion(place, body.craftToSpace(velocity, place, frame, time));
     }
 
     public Around around(double time) {

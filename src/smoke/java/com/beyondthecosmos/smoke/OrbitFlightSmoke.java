@@ -25,6 +25,7 @@ import com.beyondthecosmos.rocketry.ThrusterBlockEntity;
 import com.beyondthecosmos.space.Atmosphere;
 import com.beyondthecosmos.space.CelestialBodies;
 import com.beyondthecosmos.space.Gravity;
+import com.beyondthecosmos.space.PlanetShape;
 import com.beyondthecosmos.space.SpaceFrame;
 import com.beyondthecosmos.space.sable.CabinEyes;
 import com.beyondthecosmos.space.sable.CraftAero;
@@ -99,7 +100,7 @@ final class OrbitFlightSmoke {
     private static Phase phase = Phase.GROUND;
 
     private static final double G = 11;
-    private static final double TOP = 200, CROSS = 75, GAIN = 2;
+    private static final double TOP = 200, GAIN = 2;
     private static final double HIGHEST = 118_000, LOWEST = 108_000;
     private static final double FREE = 1.0E-5, THIN = 1.0E-4;
     private static final long LAUNCH_DAY_TIME = 0;
@@ -572,10 +573,7 @@ final class OrbitFlightSmoke {
             if (crossed >= 0) { stop("Fell back into Earth's world after crossing into space"); return; }
             double y = pose.position().y();
             if (Double.isNaN(startY)) startY = y;
-            double exit = CelestialBodies.EARTH.exitAltitude();
-            double braking = Math.sqrt(CROSS * CROSS + 2 * G * Math.max(0, exit - y));
-            double want = Math.min(TOP, braking), ahead = braking < TOP ? -G : 0;
-            float throttle = full > 0 ? (float) Mth.clamp((G + ahead + GAIN * (want - v.y)) / full, 0, 1) : 1;
+            float throttle = full > 0 ? (float) Mth.clamp((G + GAIN * (TOP - v.y)) / full, 0, 1) : 1;
             panel.setRcs(true, 0);
             panel.setHold(true, ControlPanelBlockEntity.HOLD_MANEUVER, new Vector3d(0, 1, 0));
             panel.setControls(throttle, true);
@@ -596,7 +594,7 @@ final class OrbitFlightSmoke {
             Vec3 r = at.subtract(ruler.center()), u = truly.subtract(ruler.velocity().scale(20));
             double mu = ruler.mu(), rr = r.length();
             h = CelestialBodies.EARTH.distanceToSurface(at, time);
-            double ground0 = rr - h;
+            double ground0 = ruler.radius();
             Vec3 up = r.scale(1 / rr);
             double vr = u.dot(up);
             Vec3 across = u.subtract(up.scale(vr));
@@ -605,7 +603,7 @@ final class OrbitFlightSmoke {
             double highest = energy < 0 ? -mu / (2 * energy) * (1 + e) - ground0 : Double.POSITIVE_INFINITY;
             double lowest = hm * hm / mu / (1 + e) - ground0;
             density = Atmosphere.spaceDensity(Atmosphere.EARTH, h);
-            Vec3 wind = CelestialBodies.EARTH.pointVelocity(at, time).scale(20), airflow = truly.subtract(wind);
+            Vec3 wind = CelestialBodies.EARTH.pointVelocity(at, time).scale(20);
             if (!wasInSpace) {
                 wasInSpace = true;
                 crossed = now;
@@ -634,7 +632,8 @@ final class OrbitFlightSmoke {
             Vec3 roundWay = round.lengthSqr() > 1 ? round.normalize() : east;
             switch (phase) {
                 case CLIMB -> {
-                    aim = density > FREE && airflow.lengthSqr() > 1 ? airflow.normalize() : u.normalize();
+                    double angle = Math.toRadians(PlanetShape.round() ? 25 : 35);
+                    aim = east.scale(Math.cos(angle)).add(up.scale(Math.sin(angle)));
                     throttle = highest < HIGHEST ? 1 : 0;
                     if (highest >= HIGHEST && density <= FREE) {
                         phase = Phase.COAST;

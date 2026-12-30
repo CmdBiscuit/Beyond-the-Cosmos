@@ -304,6 +304,10 @@ public record CelestialBody(String id, ResourceKey<Level> surfaceDimension, Vec3
     public Vec3 motionToSpace(Vec3 motion, Vec3 position, SurfaceFrame frame, double time, double carried) {
         return frame.toSpace(surfaceToSpaceMotion(motion, position, time)).add(pointVelocity(position, time).scale(1 - carried));
     }
+    /** A craft's speed out of this world, blocks a second: as many in space as in the world, and the ground's own motion. */
+    public Vec3 craftToSpace(Vec3 velocity, Vec3 position, SurfaceFrame frame, double time) {
+        return frame.toSpace(velocity).add(pointVelocity(position, time).scale(20));
+    }
     public Vec3 motionToSurface(Vec3 motion, Vec3 position, SurfaceFrame frame, double time) {
         return motionToSurface(motion, position, frame, time, carryWeight(position, time));
     }

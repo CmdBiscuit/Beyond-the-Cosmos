@@ -63,7 +63,7 @@ Settings are under **Mods > Beyond the Cosmos > Config**. There you can turn off
 
 ## Known problems
 
-- A ship leaving a world gains a lot of speed: about 22 times off the Moon and 12 times off Earth.
+- A player leaving a world without a ship still gains a lot of speed. Ships no longer do.
 - In a ship that leans far over, passengers who aren't at the controls can be pushed outside.
 - Multiplayer and a full Survival playthrough have had little testing.
 

@@ -124,8 +124,9 @@ public final class CraftCrossing {
         data(craft).putDouble(body.id() + "AnchorX", origin.x);
         var slot = SpaceFrame.of(body);
         move(craft, space, slot.toLocal(at, time), frame.rotation(), frame.up(),
-                member -> slot.localVelocity(body.motionToSpace(velocity(member).scale(1 / 20.0), at, frame, time, 0).scale(20), time),
-                player -> SpaceTravel.data(player).putDouble(body.id() + "AnchorX", player.getX()), time);
+                member -> slot.localVelocity(body.craftToSpace(velocity(member), at, frame, time), time),
+                player -> SpaceTravel.data(player).putDouble(body.id() + "AnchorX", player.getX()),
+                slot.localVelocity(body.motionToSpace(velocity(craft).scale(1 / 20.0), at, frame, time, 0).scale(20), time), time);
     }
 
     private static final int UP_LEAD = 10;
@@ -152,7 +153,7 @@ public final class CraftCrossing {
         var frame = body.frameAt(position.x, position.z, time);
         var group = SubLevelWarper.getSubLevelGroup(craft);
         boolean crossed = move(craft, surface, position, frame.rotation().conjugate(), new Vec3(0, 1, 0),
-                member -> entrySpeed(member, body, frame, position, time), player -> {}, time);
+                member -> entrySpeed(member, body, frame, position, time), player -> {}, null, time);
         if (crossed) for (var member : group) ENTERING.remove(member.getUniqueId());
         return crossed;
     }
@@ -228,7 +229,7 @@ public final class CraftCrossing {
     private static final Map<UUID, Long> HOLDS = new HashMap<>();
 
     private static boolean move(ServerSubLevel craft, ServerLevel target, Vec3 position, Quaterniond turn, Vec3 up,
-                                Function<ServerSubLevel, Vec3> speed, Consumer<ServerPlayer> launched, long time) {
+                                Function<ServerSubLevel, Vec3> speed, Consumer<ServerPlayer> launched, @Nullable Vec3 passing, long time) {
         ServerLevel from = craft.getLevel();
         var group = SubLevelWarper.getSubLevelGroup(craft);
         Vector3d origin = new Vector3d(craft.logicalPose().position());
@@ -241,7 +242,7 @@ public final class CraftCrossing {
         List<Crew> crew = crew(from, group);
         boolean ahead = !crew.isEmpty() && !target.dimension().equals(CelestialBodies.SPACE);
         SpaceTravel.prewarmArrival(target, position, ahead ? ARRIVAL_RADIUS : 3);
-        if (!ready(craft, group, origin, target, position, turn, speeds.get(craft.getUniqueId()), time, ahead ? 2 : 1)) return false;
+        if (!ready(craft, group, origin, target, position, turn, passing != null ? passing : speeds.get(craft.getUniqueId()), time, ahead ? 2 : 1)) return false;
         long start = System.nanoTime();
         Map<BlockPos, UUID> pilots = pilots(group);
         for (var member : crew) member.player().connection.suspendFlushing();

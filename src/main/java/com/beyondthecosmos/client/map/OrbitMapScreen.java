@@ -932,9 +932,15 @@ public final class OrbitMapScreen extends Screen {
         else if (!space && sable()) {
             var world = CelestialBodies.forSurface(game.level.dimension());
             var on = world.isPresent() ? SableCrew.chord(game.player) : null;
-            if (on != null && on.toTick() > on.fromTick() && on.to().distanceTo(on.from()) * 20 / (on.toTick() - on.fromTick()) > FLYING)
-                chord = new Chord(on.craft(), world.get().spacePosition(on.from(), on.fromTick()), world.get().spacePosition(on.to(), on.toTick()),
+            if (on != null && on.toTick() > on.fromTick() && on.to().distanceTo(on.from()) * 20 / (on.toTick() - on.fromTick()) > FLYING) {
+                var body = world.get();
+                double ticks = on.toTick() - on.fromTick(), tick = (on.fromTick() + on.toTick()) / 2;
+                Vec3 middle = on.from().lerp(on.to(), 0.5), at = body.spacePosition(middle, tick);
+                Vec3 half = body.craftToSpace(on.to().subtract(on.from()).scale(20 / ticks), at, body.frameAt(middle.x, middle.z, tick), tick)
+                        .scale((SpaceTime.at(on.toTick()) - SpaceTime.at(on.fromTick())) / 40);
+                chord = new Chord(on.craft(), at.subtract(half), at.add(half),
                         on.fromTick(), on.toTick(), SpaceTime.at(on.fromTick()), SpaceTime.at(on.toTick()));
+            }
         }
         var own = ownCraft();
         if (chord == null && own == null && space && SpaceCarry.falling()) {
