@@ -2,7 +2,7 @@
 
 A space exploration mod for **Minecraft 1.21.1** on **NeoForge 21.1.232 or later**. Build your own rocket, fly it off Earth, and explore the solar system without loading screens.
 
-**Version 0.1.0, early release.** Expect bugs, and back up your worlds.
+**Version 0.0.2, early release.** Expect bugs, and back up your worlds.
 
 ## What you need
 
@@ -76,7 +76,7 @@ You need a Java 21 JDK. On Windows, double-click `Run Client.cmd` to play or `Bu
 .\gradlew.bat build
 ```
 
-The finished mod is `build/libs/beyond-the-cosmos-0.1.0.jar`. The jar ending in `-sources` is for developers only.
+The finished mod is `build/libs/beyond-the-cosmos-0.0.2.jar`. The jar ending in `-sources` is for developers only.
 
 Add `-PnoAeronautics` to run without Create Aeronautics, or `-PnoCreate` to run without both. See `docs/TESTING.md` for the tests and `docs/CODE-LAYOUT.md` for the code layout.
 
