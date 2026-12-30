@@ -1,0 +1,26 @@
+{
+    "vertex": "beyondthecosmos:black_hole",
+    "fragment": "beyondthecosmos:black_hole",
+    "samplers": [
+        { "name": "Sampler0" }
+    ],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ColorModulator", "type": "float", "count": 4, "values": [1, 1, 1, 1] },
+        { "name": "CamPos", "type": "float", "count": 3, "values": [0, 0, 25] },
+        { "name": "ViewToHole", "type": "matrix3x3", "count": 9, "values": [1, 0, 0, 0, 1, 0, 0, 0, 1] },
+        { "name": "Disk", "type": "float", "count": 3, "values": [3, 12, 2.7] },
+        { "name": "Time", "type": "float", "count": 1, "values": [0] },
+        { "name": "Cube", "type": "float", "count": 1, "values": [0] },
+        { "name": "Pass", "type": "float", "count": 1, "values": [2] },
+        { "name": "Exposure", "type": "float", "count": 1, "values": [1.3] },
+        { "name": "StarGain", "type": "float", "count": 1, "values": [1] },
+        { "name": "GalaxyPole", "type": "float", "count": 3, "values": [-0.12, 0.93, 0.35] },
+        { "name": "GalaxyCore", "type": "float", "count": 3, "values": [-0.88, -0.13, 0.45] },
+        { "name": "Static", "type": "float", "count": 1, "values": [0] },
+        { "name": "Blue", "type": "float", "count": 1, "values": [0] },
+        { "name": "DiskPicture", "type": "float", "count": 1, "values": [0] },
+        { "name": "DiskU", "type": "float", "count": 2, "values": [-0.1053605, 1.3862944] }
+    ]
+}

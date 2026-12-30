@@ -1,0 +1,17 @@
+{
+  "textures": {
+    "particle": "beyondthecosmos:block/carbon_heat_shield_rim",
+    "rim": "beyondthecosmos:block/carbon_heat_shield_rim"
+  },
+  "elements": [
+    {
+      "from": [0, 2, -1],
+      "to": [2, 14, 0],
+      "faces": {
+        "north": {"texture": "#rim"},
+        "west": {"texture": "#rim"},
+        "east": {"texture": "#rim"}
+      }
+    }
+  ]
+}

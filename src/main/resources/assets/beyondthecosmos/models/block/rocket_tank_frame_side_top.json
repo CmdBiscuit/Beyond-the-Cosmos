@@ -1,0 +1,4 @@
+{ "render_type": "minecraft:cutout", "textures": { "particle": "beyondthecosmos:block/rocket_tank_frame", "frame": "beyondthecosmos:block/rocket_tank_frame", "upright": "beyondthecosmos:block/rocket_tank_frame_upright" },
+  "elements": [
+    { "from": [0, 14, 0], "to": [16, 16, 0.5], "faces": { "north": { "texture": "#frame", "cullface": "north" }, "down": { "texture": "#frame", "uv": [0, 1, 16, 1.5], "cullface": "north" } } }
+  ] }

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=up": { "model": "beyondthecosmos:block/tracking_solar_panel" },
+    "facing=down": { "model": "beyondthecosmos:block/tracking_solar_panel", "x": 180 },
+    "facing=north": { "model": "beyondthecosmos:block/tracking_solar_panel", "x": 90 },
+    "facing=south": { "model": "beyondthecosmos:block/tracking_solar_panel", "x": 90, "y": 180 },
+    "facing=west": { "model": "beyondthecosmos:block/tracking_solar_panel", "x": 90, "y": 270 },
+    "facing=east": { "model": "beyondthecosmos:block/tracking_solar_panel", "x": 90, "y": 90 }
+  }
+}

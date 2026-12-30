@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "venusian_regolith",
+  "model_identifier": "beyondthecosmos:venusian_regolith",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "venusian_regolith",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "a6160a51-6671-3b88-9ef7-af15f6e3b764"
+    }
+  ],
+  "outliner": ["a6160a51-6671-3b88-9ef7-af15f6e3b764"],
+  "textures": [
+    {
+      "name": "venusian_regolith.png",
+      "id": "0",
+      "uuid": "f8a0c954-3f3b-37e4-bdde-67bed74e25f0",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAw0lEQVR4Xn3SMQoCUQwE0D2VnZ0gWGkpWNnYWHkAL+Clzed9ZoOoELLZ/JnM5O8uz+uh4nHeyX8KyMXjdtxe9hsHr/sp2WmPxYwihKMOGjlqU8FxEdCMyKAMnQqR06rMTwVyj0Fw/GGDoMIg/WnJS0Zmb2qMga0KJnUR0dcYClq5nxRy9skywxJOCNGBUFTfrKnQXaaG0wx//XCgX/dRy/OWCtf/CMb0w4ecCsIN9o+VTkyuP18QGanT/QwFBC8QvwrIN94eEvcSBXUpAAAAAElFTkSuQmCC"
+    }
+  ]
+}

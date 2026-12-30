@@ -1,0 +1,8 @@
+{
+  "type": "beyondthecosmos:floating_cluster",
+  "biomes": "#beyondthecosmos:has_structure/floating_clusters",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "deck": "deep"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "beyondthecosmos:block/solid_rocket_booster",
+  "display": {
+    "gui": { "rotation": [-80, 0, 225], "translation": [0, 0, 0], "scale": [0.625, 0.625, 0.625] }
+  }
+}

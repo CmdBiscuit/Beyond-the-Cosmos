@@ -1,0 +1,11 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "beyondthecosmos:deuterium", "count": 4 },
+    { "item": "beyondthecosmos:helium3", "count": 1 },
+    { "item": "beyondthecosmos:propellant_tank", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_fusion_pack",
+  "result": { "id": "beyondthecosmos:fusion_pack", "count": 1 }
+}

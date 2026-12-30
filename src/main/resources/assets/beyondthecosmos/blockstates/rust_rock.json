@@ -1,0 +1,86 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "beyondthecosmos:block/rust_rock",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_2",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_2",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_2",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_2",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_3",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_3",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_3",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_3",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_4",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_4",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_4",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/rust_rock_4",
+        "weight": 1,
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"create"}],
+  "type": "beyondthecosmos:workbench",
+  "tab": "control",
+  "ingredients": [
+    { "item": "create:analog_lever", "count": 1 },
+    { "item": "create:speedometer", "count": 1 },
+    { "item": "create:electron_tube", "count": 2 },
+    { "item": "create:brass_casing", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:control_panel", "count": 1 }
+}

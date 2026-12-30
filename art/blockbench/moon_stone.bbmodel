@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "moon_stone",
+  "model_identifier": "beyondthecosmos:moon_stone",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "moon_stone",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "6ed08a28-d1ab-3af3-950b-037cdb5350a9"
+    }
+  ],
+  "outliner": ["6ed08a28-d1ab-3af3-950b-037cdb5350a9"],
+  "textures": [
+    {
+      "name": "moon_stone.png",
+      "id": "0",
+      "uuid": "bd9fc6c9-2ac0-3ece-a01f-fec85f82c255",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAz0lEQVR4Xl2SMQoCQRRD53aCeAMLwdpG2M5K2MZKsLMSvIONeDgz+z7ZMBCHzG6Sn/3Y5utFeNxv0/kkolNcgPNWxLzp9/t+bIMM3FedjWzu79dTENc5qD2kTwCoDRfzKDxl4LXjIf4qKqwGS4+HfU7PYEivlBMxo7BIKWwFZU2Yl11pTtaQNIdMS7Ey6MJmMKNOWNYNpIJsKF0Wg5cB9xCffXbbDbzhY1FuhSHj/WT9aINIG7QMweYyAPPs47MMQ7zzLLUaZf350mPkxvzkD+ZtfknOQ2hqAAAAAElFTkSuQmCC"
+    }
+  ]
+}

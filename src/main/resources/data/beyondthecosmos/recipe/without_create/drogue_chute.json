@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:not","value":{"type":"neoforge:mod_loaded","modid":"create"}}],
+  "type": "beyondthecosmos:workbench",
+  "tab": "landing",
+  "ingredients": [
+    { "item": "minecraft:orange_wool", "count": 1 },
+    { "item": "minecraft:string", "count": 2 },
+    { "item": "minecraft:barrel", "count": 1 },
+    { "item": "minecraft:iron_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:drogue_chute", "count": 1 }
+}

@@ -1,0 +1,15 @@
+{
+  "dimension": "beyondthecosmos:titan",
+  "priority": 100,
+  "base_gravity": [0.0, -1.516, 0.0],
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {"altitude": -64.0, "value": 1.6, "slope": 0.0},
+    {"altitude": 80.0, "value": 1.45, "slope": -0.0028},
+    {"altitude": 250.0, "value": 0.88, "slope": -0.0022},
+    {"altitude": 500.0, "value": 0.36, "slope": -0.0012},
+    {"altitude": 800.0, "value": 0.06, "slope": -0.00025},
+    {"altitude": 1024.0, "value": 0.0, "slope": 0.0}
+  ],
+  "universal_drag": 0.09
+}

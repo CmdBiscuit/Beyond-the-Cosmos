@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "engines",
+  "ingredients": [
+    { "item": "beyondthecosmos:titanium_ingot", "count": 5 },
+    { "item": "beyondthecosmos:basic_thruster", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_medium_thruster",
+  "result": { "id": "beyondthecosmos:medium_thruster", "count": 1 }
+}

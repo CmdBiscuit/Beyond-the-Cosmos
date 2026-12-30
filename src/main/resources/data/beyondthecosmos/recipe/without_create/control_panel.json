@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:not","value":{"type":"neoforge:mod_loaded","modid":"create"}}],
+  "type": "beyondthecosmos:workbench",
+  "tab": "control",
+  "ingredients": [
+    { "item": "minecraft:lever", "count": 1 },
+    { "item": "minecraft:compass", "count": 1 },
+    { "item": "minecraft:redstone_torch", "count": 2 },
+    { "item": "minecraft:gold_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:control_panel", "count": 1 }
+}

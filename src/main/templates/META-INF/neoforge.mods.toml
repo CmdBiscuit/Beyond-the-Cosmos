@@ -1,0 +1,71 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="beyondthecosmos.png"
+description='''
+Build your own rocket, fly it off Earth and explore the solar system, with no loading screens on the way.
+Choose cube planets or realistic round ones. Orbit, plan maneuvers on the map, warp time, and land on the Moon, Mercury,
+Venus, Mars and the moons of Jupiter and Saturn. Fly down into the clouds of the gas giants, mine the asteroid belt, or
+take the wormhole near Saturn to the black hole Gargantua and its three worlds.
+Rockets have fuel, stages, docking ports, parachutes, heat shields and landing legs. Space suits, sealed rooms, power and
+artificial gravity keep your crew alive.
+Needs Sable and Dimensional Sable. Works with Create and Create Aeronautics, and without them.
+Early release: expect bugs, and back up your worlds.
+'''
+credits="Planet photographs for the realistic planets: Solar System Scope (solarsystemscope.com/textures), CC BY 4.0, based on NASA elevation and imagery data. Maps of Saturn's moons Rhea, Dione and Iapetus: NASA/JPL/Space Science Institute (Cassini; NASA Photojournal PIA14928, PIA12814, PIA11116). Maps of Jupiter's moons Io, Europa, Ganymede and Callisto: NASA/JPL/USGS Astrogeology Science Center (Voyager and Galileo global mosaics)."
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="${neo_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="create"
+type="optional"
+versionRange="[6.0.10,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="sable"
+type="required"
+versionRange="[2.0.6,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="aeronautics"
+type="optional"
+versionRange="[1.3.2,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="dimensional_sable"
+type="required"
+versionRange="[1.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config="beyondthecosmos.mixins.json"
+
+[[mixins]]
+config="beyondthecosmos.sodium.mixins.json"
+
+[[mixins]]
+config="beyondthecosmos.flywheel.mixins.json"

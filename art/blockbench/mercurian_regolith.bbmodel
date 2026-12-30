@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "mercurian_regolith",
+  "model_identifier": "beyondthecosmos:mercurian_regolith",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "mercurian_regolith",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "21c60ea0-84dd-3ca3-ab8e-1a6791e9016e"
+    }
+  ],
+  "outliner": ["21c60ea0-84dd-3ca3-ab8e-1a6791e9016e"],
+  "textures": [
+    {
+      "name": "mercurian_regolith.png",
+      "id": "0",
+      "uuid": "5eab93fc-0740-3ac8-93a0-9408c72c1416",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAxElEQVR4Xm2SsQrCQBBE84t2gmAjNikEGxuxSmPrHzvnOx5DEJa4l523O7dmedyu2/OeSJJYL6c8P+9XwmNrFjIKPK2BnY+HhKUB5Kyua7shEyCTSbm7OkSTA8AAnSAJpCQJBEt+vIZm4J2QBDLJnNAGnCDGfWCWZG0JXt+UeuAAtKFRdQxXMwBoFap7Y/8vTbhQdd4KZkxwA2I0A3MZcwJoW0LK+5ZOgJaY3plZf5vpIRvfkl0JTNoe0qbzj2tMMx5b8wWoNlJ2UfTfwQAAAABJRU5ErkJggg=="
+    }
+  ]
+}

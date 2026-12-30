@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "engines",
+  "ingredients": [
+    { "item": "minecraft:iron_ingot", "count": 4 },
+    { "item": "minecraft:glass_pane", "count": 1 },
+    { "item": "minecraft:light_blue_wool", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:oxidizer_tank", "count": 2 }
+}

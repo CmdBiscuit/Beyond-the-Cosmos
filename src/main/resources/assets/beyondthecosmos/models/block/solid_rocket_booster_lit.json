@@ -1,0 +1,35 @@
+{
+  "__comment": "Written by tools/EngineModelMaker.java: the solid rocket booster, burning.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/solid_rocket_booster_side",
+    "side": "beyondthecosmos:block/solid_rocket_booster_side",
+    "end": "beyondthecosmos:block/solid_rocket_booster_end",
+    "nozzle": "beyondthecosmos:block/solid_rocket_booster_nozzle_lit"
+  },
+  "elements": [
+    {
+      "__comment": "The casing, white with orange bands, its exhaust north.",
+      "from": [2, 2, 4], "to": [14, 14, 16],
+      "faces": {
+        "east": { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#end", "cullface": "south" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#end" }
+      }
+    },
+    {
+      "__comment": "The nozzle.",
+      "from": [4, 4, 0], "to": [12, 12, 4],
+      "faces": {
+        "east": { "uv": [0, 0, 16, 4], "texture": "#nozzle" },
+        "west": { "uv": [0, 0, 16, 4], "texture": "#nozzle" },
+        "up": { "uv": [0, 0, 16, 4], "texture": "#nozzle" },
+        "down": { "uv": [0, 0, 16, 4], "texture": "#nozzle" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#nozzle", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    }
+  ]
+}

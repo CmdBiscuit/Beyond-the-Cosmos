@@ -1,0 +1,16 @@
+{
+  "dimension": "beyondthecosmos:saturn",
+  "priority": 100,
+  "base_gravity": [0.0, -11.715, 0.0],
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {"altitude": -2032.0, "value": 188.6701, "slope": -0.471675},
+    {"altitude": -1500.0, "value": 49.8990, "slope": -0.124747},
+    {"altitude": -1040.0, "value": 15.7998, "slope": -0.039500},
+    {"altitude": -420.0, "value": 3.3535, "slope": -0.008384},
+    {"altitude": 64.0, "value": 1.0000, "slope": -0.002500},
+    {"altitude": 600.0, "value": 0.2618, "slope": -0.000618},
+    {"altitude": 1024.0, "value": 0.0, "slope": -0.000618}
+  ],
+  "universal_drag": 0.09
+}

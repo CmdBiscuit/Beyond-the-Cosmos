@@ -1,0 +1,17 @@
+{
+  "type": "beyondthecosmos:europa",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:jupiter_moon",
+      "moon": "europa",
+      "biomes": {
+        "europa_fresh_ice": "beyondthecosmos:europa_fresh_ice",
+        "chaos": "beyondthecosmos:europa_chaos",
+        "lineae": "beyondthecosmos:europa_lineae",
+        "ice_plains": "beyondthecosmos:europa_ice_plains"
+      }
+    },
+    "settings": "beyondthecosmos:europa"
+  }
+}

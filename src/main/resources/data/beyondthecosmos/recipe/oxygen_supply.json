@@ -1,0 +1,12 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "power",
+  "ingredients": [
+    { "item": "minecraft:iron_ingot", "count": 4 },
+    { "item": "minecraft:iron_bars", "count": 1 },
+    { "item": "beyondthecosmos:oxygen_tank", "count": 2 },
+    { "item": "minecraft:redstone", "count": 1 },
+    { "item": "minecraft:copper_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:oxygen_supply", "count": 1 }
+}

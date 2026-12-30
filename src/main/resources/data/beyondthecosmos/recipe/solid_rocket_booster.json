@@ -1,0 +1,11 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"create"}],
+  "type": "beyondthecosmos:workbench",
+  "tab": "engines",
+  "ingredients": [
+    { "item": "create:iron_sheet", "count": 4 },
+    { "item": "beyondthecosmos:perchlorate", "count": 2 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_solid_rocket_booster",
+  "result": { "id": "beyondthecosmos:solid_rocket_booster", "count": 1 }
+}

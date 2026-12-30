@@ -1,0 +1,16 @@
+{
+  "type": "beyondthecosmos:iapetus",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:icy_moon",
+      "moon": "iapetus",
+      "cratered_plains": "beyondthecosmos:icy_moon_cratered_plains",
+      "dusky_plains": "beyondthecosmos:icy_moon_dusky_plains",
+      "fresh_ice": "beyondthecosmos:icy_moon_fresh_ice",
+      "dark_ground": "beyondthecosmos:icy_moon_dark_ground",
+      "ridge": "beyondthecosmos:icy_moon_ridge"
+    },
+    "settings": "beyondthecosmos:iapetus"
+  }
+}

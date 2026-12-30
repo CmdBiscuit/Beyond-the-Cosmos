@@ -1,0 +1,17 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "beyondthecosmos:block/control_panel_needle",
+    "needle": "beyondthecosmos:block/control_panel_needle"
+  },
+  "elements": [
+    {
+      "__comment": "The gauge's needle, from the dial's middle upward, just in front of the board (the renderer swings it).",
+      "from": [7.75, 12.5, 9.85], "to": [8.25, 15, 9.95],
+      "faces": {
+        "north": { "uv": [0, 0, 1, 5], "texture": "#needle" },
+        "south": { "uv": [0, 0, 1, 5], "texture": "#needle" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "__comment": "Written by tools/OresTexturePainter.java: Titan's landing airbags, the bags north, the mount against the hull south.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/landing_airbags_bag",
+    "bag": "beyondthecosmos:block/landing_airbags_bag",
+    "side": "beyondthecosmos:block/landing_strut_side",
+    "pad": "beyondthecosmos:block/landing_strut_pad"
+  },
+  "elements": [
+    {
+      "__comment": "The mount on the hull.",
+      "from": [3, 3, 13], "to": [13, 13, 16],
+      "faces": {
+        "east": { "uv": [0, 0, 16, 5], "texture": "#side" },
+        "west": { "uv": [0, 0, 16, 5], "texture": "#side" },
+        "up": { "uv": [0, 0, 16, 5], "texture": "#side" },
+        "down": { "uv": [0, 0, 16, 5], "texture": "#side" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pad", "cullface": "south" }
+      }
+    },
+    {
+      "__comment": "The bags.",
+      "from": [1, 1, 1], "to": [15, 15, 13],
+      "faces": {
+        "east": { "uv": [1, 1, 15, 13], "texture": "#bag" },
+        "west": { "uv": [1, 1, 15, 13], "texture": "#bag" },
+        "up": { "uv": [1, 1, 15, 13], "texture": "#bag" },
+        "down": { "uv": [1, 1, 15, 13], "texture": "#bag" },
+        "south": { "uv": [1, 1, 15, 15], "texture": "#bag" },
+        "north": { "uv": [1, 1, 15, 15], "texture": "#bag" }
+      }
+    },
+    {
+      "__comment": "Their front, bulging.",
+      "from": [2, 2, 0], "to": [14, 14, 1],
+      "faces": {
+        "east": { "uv": [0, 2, 1, 14], "texture": "#bag" },
+        "west": { "uv": [0, 2, 1, 14], "texture": "#bag" },
+        "up": { "uv": [2, 0, 14, 1], "texture": "#bag" },
+        "down": { "uv": [2, 0, 14, 1], "texture": "#bag" },
+        "north": { "uv": [2, 2, 14, 14], "texture": "#bag", "cullface": "north" }
+      }
+    }
+  ]
+}

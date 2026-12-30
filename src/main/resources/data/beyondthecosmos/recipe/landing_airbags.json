@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "landing",
+  "ingredients": [
+    { "item": "beyondthecosmos:plastic_sheet", "count": 5 },
+    { "item": "minecraft:gunpowder", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_landing_airbags",
+  "result": { "id": "beyondthecosmos:landing_airbags", "count": 2 }
+}

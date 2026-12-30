@@ -1,0 +1,15 @@
+{
+  "type": "beyondthecosmos:mars",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:mars",
+      "plains": "beyondthecosmos:mars_plains",
+      "highlands": "beyondthecosmos:mars_highlands",
+      "volcanic": "beyondthecosmos:mars_volcanic",
+      "canyon": "beyondthecosmos:mars_canyon",
+      "polar": "beyondthecosmos:mars_polar"
+    },
+    "settings": "beyondthecosmos:mars"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "materials",
+  "ingredients": [
+    { "item": "beyondthecosmos:graphite", "count": 6 },
+    { "item": "minecraft:string", "count": 3 }
+  ],
+  "result": { "id": "beyondthecosmos:carbon_fibre", "count": 3 }
+}

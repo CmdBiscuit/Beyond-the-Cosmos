@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:helium3", "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 4 } }] }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:blueprint_fusion_torch" }] },
+    { "rolls": { "type": "minecraft:uniform", "min": 3, "max": 5 }, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:helium3", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 5 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:ammonia_crystal", "weight": 10, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 8 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:sulphur", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 8 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:propellant_tank", "weight": 4 }, { "type": "minecraft:item", "name": "beyondthecosmos:oxygen_tank", "weight": 4 }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "minecraft:written_book", "functions": [
+    { "function": "minecraft:set_book_cover", "title": "Station Aerie log", "author": "Station chief J. Tanaka", "generation": 2 },
+    { "function": "minecraft:set_written_book_pages", "pages": [{ "translate": "log.beyondthecosmos.cloud_station.1" }, { "translate": "log.beyondthecosmos.cloud_station.2" }, { "translate": "log.beyondthecosmos.cloud_station.3" }], "mode": "replace_all" }
+  ] }] }
+  ],
+  "random_sequence": "beyondthecosmos:chests/cloud_station"
+}

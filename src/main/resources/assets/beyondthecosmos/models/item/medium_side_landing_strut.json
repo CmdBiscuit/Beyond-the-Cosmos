@@ -1,0 +1,83 @@
+{
+  "__comment": "Written by tools/LandingStrutArt.java: the medium side landing strut in the inventory, its leg folded up.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/landing_strut_side",
+    "side": "beyondthecosmos:block/landing_strut_side",
+    "plate": "beyondthecosmos:block/side_landing_strut_plate",
+    "leg": "beyondthecosmos:block/landing_strut_leg",
+    "pad": "beyondthecosmos:block/landing_strut_pad"
+  },
+  "elements": [
+    {
+      "__comment": "The mount plate on the hull; the groove down its face is where the leg lies folded.",
+      "from": [1, 1, 14], "to": [15, 15, 16],
+      "faces": {
+        "north": { "texture": "#plate" },
+        "south": { "texture": "#plate", "cullface": "south" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "__comment": "A lug of the hinge, beside the leg.",
+      "from": [3, 2, 8], "to": [5, 6, 14],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "__comment": "A lug of the hinge, beside the leg.",
+      "from": [11, 2, 8], "to": [13, 6, 14],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "__comment": "The hinge's pin, polished, through the lugs and the leg's top.",
+      "from": [2, 3, 9], "to": [14, 5, 11],
+      "faces": {
+        "north": { "uv": [7, 0, 9, 12], "rotation": 90, "texture": "#leg" },
+        "south": { "uv": [7, 0, 9, 12], "rotation": 90, "texture": "#leg" },
+        "up": { "uv": [7, 0, 9, 12], "rotation": 90, "texture": "#leg" },
+        "down": { "uv": [7, 0, 9, 12], "rotation": 90, "texture": "#leg" },
+        "east": { "uv": [7, 7, 9, 9], "texture": "#leg" },
+        "west": { "uv": [7, 7, 9, 9], "texture": "#leg" }
+      }
+    },
+    {
+      "__comment": "The leg, folded up flat in front of the plate.",
+      "from": [5, 4, 7], "to": [11, 14, 13],
+      "faces": {
+        "north": { "uv": [5, 0, 11, 10], "texture": "#leg" },
+        "south": { "uv": [5, 0, 11, 10], "texture": "#leg" },
+        "east": { "uv": [5, 0, 11, 10], "texture": "#leg" },
+        "west": { "uv": [5, 0, 11, 10], "texture": "#leg" }
+      }
+    },
+    {
+      "__comment": "The foot pad, on top of the folded leg.",
+      "from": [2, 14, 2], "to": [14, 16, 14],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": "#pad" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#pad" },
+        "north": { "uv": [2, 13, 14, 15], "texture": "#side" },
+        "south": { "uv": [2, 13, 14, 15], "texture": "#side" },
+        "east": { "uv": [0, 13, 12, 15], "texture": "#side" },
+        "west": { "uv": [0, 13, 12, 15], "texture": "#side" }
+      }
+    }
+  ]
+}

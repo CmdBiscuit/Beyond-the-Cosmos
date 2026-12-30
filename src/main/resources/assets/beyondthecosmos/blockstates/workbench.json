@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,half=vise": { "model": "beyondthecosmos:block/workbench_vise" },
+    "facing=east,half=vise": { "model": "beyondthecosmos:block/workbench_vise", "y": 90 },
+    "facing=south,half=vise": { "model": "beyondthecosmos:block/workbench_vise", "y": 180 },
+    "facing=west,half=vise": { "model": "beyondthecosmos:block/workbench_vise", "y": 270 },
+    "facing=north,half=print": { "model": "beyondthecosmos:block/workbench_print" },
+    "facing=east,half=print": { "model": "beyondthecosmos:block/workbench_print", "y": 90 },
+    "facing=south,half=print": { "model": "beyondthecosmos:block/workbench_print", "y": 180 },
+    "facing=west,half=print": { "model": "beyondthecosmos:block/workbench_print", "y": 270 }
+  }
+}

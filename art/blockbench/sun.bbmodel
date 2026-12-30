@@ -1,0 +1,114 @@
+{
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "textures": [
+    {
+      "width": 32,
+      "name": "sun.png",
+      "id": "0",
+      "folder": "environment",
+      "uuid": "f13e0388-c353-e841-d6b1-cfa4c6cb3c20",
+      "particle": true,
+      "namespace": "beyondthecosmos",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC5SURBVFhH1ZGxEYQwDATpkC6+C0qhDIIv4jugAVKGjAACrA+WOXBk+4INJMunBXfbtz9q0rFRmr/A/vsUpV2BYxmfWaeLebiImn3eSxgLcKHqUwB9I4EIUoEU4TlzUm0g8BJw61OI+AlwEQPfBKMWGAjEMBeSzIX8IAMBBkdNAZ5nYiwQKBE+jZgzEmBQLCLq3FeAgepJYi63ThgI8FeqxRTlnBA3EOACBqrFvCfm2hcoRXsCtagucAL4WkCwgA/OdQAAAABJRU5ErkJggg==",
+      "height": 32,
+      "render_mode": "default"
+    }
+  ],
+  "outliner": [
+    "9b5ab0fb-64fb-942c-2416-95750d48ffaa"
+  ],
+  "meta": {
+    "format_version": "4.10",
+    "box_uv": false,
+    "model_format": "java_block"
+  },
+  "model_identifier": "beyondthecosmos:sun",
+  "resolution": {
+    "height": 32,
+    "width": 32
+  },
+  "name": "sun",
+  "elements": [
+    {
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "autouv": 0,
+      "color": 0,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "up": {
+          "texture": 0,
+          "uv": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        "east": {
+          "texture": 0,
+          "uv": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        "south": {
+          "texture": 0,
+          "uv": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        "down": {
+          "texture": 0,
+          "uv": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        "north": {
+          "texture": 0,
+          "uv": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        "west": {
+          "texture": 0,
+          "uv": [
+            0,
+            0,
+            32,
+            32
+          ]
+        }
+      },
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "name": "sun",
+      "uuid": "9b5ab0fb-64fb-942c-2416-95750d48ffaa"
+    }
+  ]
+}

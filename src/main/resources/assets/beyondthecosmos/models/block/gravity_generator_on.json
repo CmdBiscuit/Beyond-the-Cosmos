@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "beyondthecosmos:block/gravity_generator_side",
+    "up": "beyondthecosmos:block/gravity_generator_front_on",
+    "down": "beyondthecosmos:block/gravity_generator_back",
+    "north": "beyondthecosmos:block/gravity_generator_side",
+    "south": "beyondthecosmos:block/gravity_generator_side",
+    "east": "beyondthecosmos:block/gravity_generator_side",
+    "west": "beyondthecosmos:block/gravity_generator_side"
+  }
+}

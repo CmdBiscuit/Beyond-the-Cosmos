@@ -1,0 +1,8 @@
+{
+  "__comment": "Docked: its lamps lit green, and its collar's band, which shows with the rings pressed together.",
+  "parent": "beyondthecosmos:block/docking_port",
+  "textures": {
+    "front": "beyondthecosmos:block/docking_port_front_docked",
+    "side": "beyondthecosmos:block/docking_port_side_docked"
+  }
+}

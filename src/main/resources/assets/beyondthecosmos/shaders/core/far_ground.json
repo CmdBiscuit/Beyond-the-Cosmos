@@ -1,0 +1,21 @@
+{
+    "vertex": "beyondthecosmos:far_ground",
+    "fragment": "beyondthecosmos:far_ground",
+    "samplers": [
+        { "name": "Sampler0" }
+    ],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "Origin", "type": "float", "count": 3, "values": [0, 0, 0] },
+        { "name": "Scale", "type": "float", "count": 1, "values": [1] },
+        { "name": "Curve", "type": "float", "count": 3, "values": [0, 0, 64] },
+        { "name": "Sink", "type": "float", "count": 3, "values": [0, 0, 1] },
+        { "name": "Gain", "type": "float", "count": 3, "values": [1, 1, 1] },
+        { "name": "GroundLight", "type": "float", "count": 3, "values": [1, 1, 1] },
+        { "name": "LavaLight", "type": "float", "count": 3, "values": [1, 1, 1] },
+        { "name": "Lava", "type": "float", "count": 3, "values": [0.8, 0.35, 0.08] },
+        { "name": "Fade", "type": "float", "count": 1, "values": [1] },
+        { "name": "Unboost", "type": "float", "count": 1, "values": [0] }
+    ]
+}

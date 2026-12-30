@@ -1,0 +1,40 @@
+#version 150
+
+#moj_import <light.glsl>
+#moj_import <fog.glsl>
+#moj_import <beyondthecosmos_space.glsl>
+
+in vec3 Position;
+in vec4 Color;
+in vec2 UV0;
+in ivec2 UV2;
+in vec3 Normal;
+
+uniform sampler2D Sampler2;
+
+uniform mat4 ModelViewMat;
+uniform mat4 ProjMat;
+uniform vec3 ChunkOffset;
+uniform int FogShape;
+
+out float vertexDistance;
+out vec4 vertexColor;
+out vec2 texCoord0;
+out vec4 btcColor;
+out vec3 btcBlock;
+out vec3 btcNormal;
+out vec3 btcPos;
+
+void main() {
+    vec3 pos = Position + ChunkOffset;
+    gl_Position = ProjMat * ModelViewMat * vec4(pos, 1.0);
+
+    vertexDistance = fog_distance(pos, FogShape);
+    vertexColor = Color * minecraft_sample_lightmap(Sampler2, UV2);
+    texCoord0 = UV0;
+
+    btcColor = Color;
+    btcBlock = btc_block(Sampler2, UV2);
+    btcNormal = btc_world_dir(ModelViewMat, Normal);
+    btcPos = btc_world_pos(ModelViewMat, pos);
+}

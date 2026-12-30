@@ -1,0 +1,7 @@
+{
+  "parent": "beyondthecosmos:block/rcs_thruster",
+  "textures": {
+    "particle": "beyondthecosmos:block/titanium_rcs",
+    "rcs": "beyondthecosmos:block/titanium_rcs"
+  }
+}

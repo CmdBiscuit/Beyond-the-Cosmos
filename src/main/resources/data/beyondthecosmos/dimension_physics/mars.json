@@ -1,0 +1,18 @@
+{
+  "dimension": "beyondthecosmos:mars",
+  "priority": 100,
+  "base_gravity": [0.0, -4.17, 0.0],
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {"altitude": -64.0, "value": 0.0186, "slope": 0.0},
+    {"altitude": 64.0, "value": 0.0063, "slope": -0.000054},
+    {"altitude": 180.0, "value": 0.0023, "slope": -0.00002},
+    {"altitude": 220.0, "value": 0.001933, "slope": -0.00000486},
+    {"altitude": 595.0, "value": 0.00085, "slope": -0.00000211},
+    {"altitude": 941.0, "value": 0.00036, "slope": -0.000000896},
+    {"altitude": 1460.0, "value": 0.0000985, "slope": -0.000000246},
+    {"altitude": 2152.0, "value": 0.0000175, "slope": -0.0000000434},
+    {"altitude": 3100.0, "value": 0.0, "slope": 0.0}
+  ],
+  "universal_drag": 0.09
+}

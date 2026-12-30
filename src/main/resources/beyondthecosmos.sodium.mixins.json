@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.beyondthecosmos.sodiummixin",
+  "plugin": "com.beyondthecosmos.client.compat.SodiumMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SodiumShaderSourceMixin",
+    "SodiumShaderStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

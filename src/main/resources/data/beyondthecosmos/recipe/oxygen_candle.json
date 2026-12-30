@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "beyondthecosmos:perchlorate", "count": 2 },
+    { "item": "minecraft:iron_nugget", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:oxygen_candle", "count": 2 }
+}

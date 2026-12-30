@@ -1,0 +1,17 @@
+{
+  "type": "beyondthecosmos:panurge",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:gargantua",
+      "planet": "panurge",
+      "biomes": {
+        "ice_sheet": "beyondthecosmos:panurge_ice_sheet",
+        "glacier": "beyondthecosmos:panurge_glacier",
+        "crevasses": "beyondthecosmos:panurge_crevasses",
+        "ridges": "beyondthecosmos:panurge_ridges"
+      }
+    },
+    "settings": "beyondthecosmos:panurge"
+  }
+}

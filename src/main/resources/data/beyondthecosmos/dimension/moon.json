@@ -1,0 +1,16 @@
+{
+  "type": "beyondthecosmos:moon",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:moon",
+      "highlands": "beyondthecosmos:moon_highlands",
+      "maria": "beyondthecosmos:moon_maria",
+      "mountains": "beyondthecosmos:moon_mountains",
+      "rayed_highlands": "beyondthecosmos:moon_rayed_highlands",
+      "rayed_maria": "beyondthecosmos:moon_rayed_maria",
+      "polar_ice": "beyondthecosmos:moon_polar_ice"
+    },
+    "settings": "beyondthecosmos:moon"
+  }
+}

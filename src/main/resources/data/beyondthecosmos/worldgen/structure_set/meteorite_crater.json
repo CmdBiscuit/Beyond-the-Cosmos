@@ -1,0 +1,4 @@
+{
+  "structures": [{ "structure": "beyondthecosmos:meteorite_crater", "weight": 1 }],
+  "placement": { "type": "minecraft:random_spread", "spacing": 56, "separation": 20, "salt": 1126207 }
+}

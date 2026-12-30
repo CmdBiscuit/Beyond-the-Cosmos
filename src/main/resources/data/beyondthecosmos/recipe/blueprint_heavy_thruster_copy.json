@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "blueprints",
+  "ingredients": [
+    { "item": "minecraft:paper", "count": 1 },
+    { "item": "minecraft:ink_sac", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_heavy_thruster",
+  "result": { "id": "beyondthecosmos:blueprint_heavy_thruster", "count": 1 }
+}

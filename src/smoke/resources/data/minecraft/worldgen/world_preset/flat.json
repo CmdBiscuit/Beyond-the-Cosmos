@@ -1,0 +1,350 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+          "biome": "minecraft:plains",
+          "features": false,
+          "lakes": false,
+          "layers": [
+            {
+              "block": "minecraft:bedrock",
+              "height": 1
+            },
+            {
+              "block": "minecraft:dirt",
+              "height": 2
+            },
+            {
+              "block": "minecraft:grass_block",
+              "height": 1
+            }
+          ],
+          "structure_overrides": [
+            "minecraft:strongholds",
+            "minecraft:villages"
+          ]
+        }
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    },
+    "beyondthecosmos:space": {
+      "type": "beyondthecosmos:space",
+      "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+          "biome": "beyondthecosmos:space",
+          "features": false,
+          "lakes": false,
+          "layers": [
+            {
+              "block": "minecraft:air",
+              "height": 1
+            }
+          ],
+          "structure_overrides": []
+        }
+      }
+    },
+    "beyondthecosmos:moon": {
+      "type": "beyondthecosmos:moon",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:moon",
+          "highlands": "beyondthecosmos:moon_highlands",
+          "maria": "beyondthecosmos:moon_maria",
+          "mountains": "beyondthecosmos:moon_mountains",
+          "rayed_highlands": "beyondthecosmos:moon_rayed_highlands",
+          "rayed_maria": "beyondthecosmos:moon_rayed_maria",
+          "polar_ice": "beyondthecosmos:moon_polar_ice"
+        },
+        "settings": "beyondthecosmos:moon"
+      }
+    },
+    "beyondthecosmos:mars": {
+      "type": "beyondthecosmos:mars",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:mars",
+          "plains": "beyondthecosmos:mars_plains",
+          "highlands": "beyondthecosmos:mars_highlands",
+          "volcanic": "beyondthecosmos:mars_volcanic",
+          "canyon": "beyondthecosmos:mars_canyon",
+          "polar": "beyondthecosmos:mars_polar"
+        },
+        "settings": "beyondthecosmos:mars"
+      }
+    },
+    "beyondthecosmos:venus": {
+      "type": "beyondthecosmos:venus",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:venus",
+          "plains": "beyondthecosmos:venus_plains",
+          "highlands": "beyondthecosmos:venus_highlands",
+          "mountains": "beyondthecosmos:venus_mountains",
+          "lava_fields": "beyondthecosmos:venus_lava_fields",
+          "volcanoes": "beyondthecosmos:venus_volcanoes",
+          "rifts": "beyondthecosmos:venus_rifts"
+        },
+        "settings": "beyondthecosmos:venus"
+      }
+    },
+    "beyondthecosmos:mercury": {
+      "type": "beyondthecosmos:mercury",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:mercury",
+          "cratered_terrain": "beyondthecosmos:mercury_cratered_terrain",
+          "smooth_plains": "beyondthecosmos:mercury_smooth_plains",
+          "massifs": "beyondthecosmos:mercury_massifs",
+          "chaotic_terrain": "beyondthecosmos:mercury_chaotic_terrain",
+          "bright_rays": "beyondthecosmos:mercury_bright_rays",
+          "hollows": "beyondthecosmos:mercury_hollows",
+          "polar_ice": "beyondthecosmos:mercury_polar_ice"
+        },
+        "settings": "beyondthecosmos:mercury"
+      }
+    },
+    "beyondthecosmos:rhea": {
+      "type": "beyondthecosmos:rhea",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:icy_moon",
+          "moon": "rhea",
+          "cratered_plains": "beyondthecosmos:icy_moon_cratered_plains",
+          "dusky_plains": "beyondthecosmos:icy_moon_dusky_plains",
+          "fresh_ice": "beyondthecosmos:icy_moon_fresh_ice",
+          "dark_ground": "beyondthecosmos:icy_moon_dark_ground",
+          "ridge": "beyondthecosmos:icy_moon_ridge"
+        },
+        "settings": "beyondthecosmos:rhea"
+      }
+    },
+    "beyondthecosmos:dione": {
+      "type": "beyondthecosmos:dione",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:icy_moon",
+          "moon": "dione",
+          "cratered_plains": "beyondthecosmos:icy_moon_cratered_plains",
+          "dusky_plains": "beyondthecosmos:icy_moon_dusky_plains",
+          "fresh_ice": "beyondthecosmos:icy_moon_fresh_ice",
+          "dark_ground": "beyondthecosmos:icy_moon_dark_ground",
+          "ridge": "beyondthecosmos:icy_moon_ridge"
+        },
+        "settings": "beyondthecosmos:dione"
+      }
+    },
+    "beyondthecosmos:iapetus": {
+      "type": "beyondthecosmos:iapetus",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:icy_moon",
+          "moon": "iapetus",
+          "cratered_plains": "beyondthecosmos:icy_moon_cratered_plains",
+          "dusky_plains": "beyondthecosmos:icy_moon_dusky_plains",
+          "fresh_ice": "beyondthecosmos:icy_moon_fresh_ice",
+          "dark_ground": "beyondthecosmos:icy_moon_dark_ground",
+          "ridge": "beyondthecosmos:icy_moon_ridge"
+        },
+        "settings": "beyondthecosmos:iapetus"
+      }
+    },
+    "beyondthecosmos:jupiter": {
+      "type": "beyondthecosmos:jupiter",
+      "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+          "biome": "beyondthecosmos:jupiter",
+          "features": false,
+          "lakes": false,
+          "layers": [{ "block": "minecraft:air", "height": 1 }],
+          "structure_overrides": ["beyondthecosmos:jupiter_clusters", "beyondthecosmos:cloud_stations"]
+        }
+      }
+    },
+    "beyondthecosmos:saturn": {
+      "type": "beyondthecosmos:saturn",
+      "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+          "biome": "beyondthecosmos:saturn",
+          "features": false,
+          "lakes": false,
+          "layers": [{ "block": "minecraft:air", "height": 1 }],
+          "structure_overrides": ["beyondthecosmos:saturn_clusters", "beyondthecosmos:cloud_stations"]
+        }
+      }
+    },
+    "beyondthecosmos:io": {
+      "type": "beyondthecosmos:io",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:jupiter_moon",
+          "moon": "io",
+          "biomes": {
+            "lava_lake": "beyondthecosmos:io_lava_lake",
+            "lava_flows": "beyondthecosmos:io_lava_flows",
+            "mountains": "beyondthecosmos:io_mountains",
+            "red_sulphur": "beyondthecosmos:io_red_sulphur",
+            "sulphur_frost": "beyondthecosmos:io_sulphur_frost",
+            "sulphur_plains": "beyondthecosmos:io_sulphur_plains"
+          }
+        },
+        "settings": "beyondthecosmos:io"
+      }
+    },
+    "beyondthecosmos:europa": {
+      "type": "beyondthecosmos:europa",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:jupiter_moon",
+          "moon": "europa",
+          "biomes": {
+            "europa_fresh_ice": "beyondthecosmos:europa_fresh_ice",
+            "chaos": "beyondthecosmos:europa_chaos",
+            "lineae": "beyondthecosmos:europa_lineae",
+            "ice_plains": "beyondthecosmos:europa_ice_plains"
+          }
+        },
+        "settings": "beyondthecosmos:europa"
+      }
+    },
+    "beyondthecosmos:ganymede": {
+      "type": "beyondthecosmos:ganymede",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:jupiter_moon",
+          "moon": "ganymede",
+          "biomes": {
+            "ganymede_fresh_ice": "beyondthecosmos:ganymede_fresh_ice",
+            "polar_frost": "beyondthecosmos:ganymede_polar_frost",
+            "dark_terrain": "beyondthecosmos:ganymede_dark_terrain",
+            "grooved_terrain": "beyondthecosmos:ganymede_grooved_terrain"
+          }
+        },
+        "settings": "beyondthecosmos:ganymede"
+      }
+    },
+    "beyondthecosmos:callisto": {
+      "type": "beyondthecosmos:callisto",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:jupiter_moon",
+          "moon": "callisto",
+          "biomes": {
+            "callisto_fresh_ice": "beyondthecosmos:callisto_fresh_ice",
+            "basin": "beyondthecosmos:callisto_basin",
+            "dark_plains": "beyondthecosmos:callisto_dark_plains"
+          }
+        },
+        "settings": "beyondthecosmos:callisto"
+      }
+    },
+    "beyondthecosmos:titan": {
+      "type": "beyondthecosmos:titan",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:titan",
+          "biomes": {
+            "sea": "beyondthecosmos:titan_sea",
+            "lake": "beyondthecosmos:titan_lake",
+            "shore": "beyondthecosmos:titan_shore",
+            "dunes": "beyondthecosmos:titan_dunes",
+            "plains": "beyondthecosmos:titan_plains",
+            "pebbles": "beyondthecosmos:titan_pebbles",
+            "xanadu": "beyondthecosmos:titan_xanadu",
+            "mountains": "beyondthecosmos:titan_mountains"
+          }
+        },
+        "settings": "beyondthecosmos:titan"
+      }
+    },
+    "beyondthecosmos:pantagruel": {
+      "type": "beyondthecosmos:pantagruel",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:gargantua",
+          "planet": "pantagruel",
+          "biomes": {
+            "silt_flats": "beyondthecosmos:pantagruel_silt_flats",
+            "sandbars": "beyondthecosmos:pantagruel_sandbars",
+            "shoals": "beyondthecosmos:pantagruel_shoals"
+          }
+        },
+        "settings": "beyondthecosmos:pantagruel"
+      }
+    },
+    "beyondthecosmos:panurge": {
+      "type": "beyondthecosmos:panurge",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:gargantua",
+          "planet": "panurge",
+          "biomes": {
+            "ice_sheet": "beyondthecosmos:panurge_ice_sheet",
+            "glacier": "beyondthecosmos:panurge_glacier",
+            "crevasses": "beyondthecosmos:panurge_crevasses",
+            "ridges": "beyondthecosmos:panurge_ridges"
+          }
+        },
+        "settings": "beyondthecosmos:panurge"
+      }
+    },
+    "beyondthecosmos:theleme": {
+      "type": "beyondthecosmos:theleme",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "beyondthecosmos:gargantua",
+          "planet": "theleme",
+          "biomes": {
+            "desert": "beyondthecosmos:theleme_desert",
+            "rust_flats": "beyondthecosmos:theleme_rust_flats",
+            "mesas": "beyondthecosmos:theleme_mesas",
+            "canyons": "beyondthecosmos:theleme_canyons",
+            "frozen_lake": "beyondthecosmos:theleme_frozen_lake"
+          }
+        },
+        "settings": "beyondthecosmos:theleme"
+      }
+    }
+  }
+}

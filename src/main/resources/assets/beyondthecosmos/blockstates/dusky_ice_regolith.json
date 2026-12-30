@@ -1,0 +1,86 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_2",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_2",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_2",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_2",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_3",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_3",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_3",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_3",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_4",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_4",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_4",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/dusky_ice_regolith_4",
+        "weight": 1,
+        "y": 270
+      }
+    ]
+  }
+}

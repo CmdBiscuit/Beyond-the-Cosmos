@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.beyondthecosmos.flywheelmixin",
+  "plugin": "com.beyondthecosmos.client.compat.FlywheelMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FlywheelProgramMixin",
+    "FlywheelShaderSourceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

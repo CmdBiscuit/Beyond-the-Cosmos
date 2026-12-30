@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "engines",
+  "ingredients": [
+    { "item": "minecraft:iron_ingot", "count": 3 },
+    { "item": "minecraft:glass_pane", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:propellant_canister", "count": 1 }
+}

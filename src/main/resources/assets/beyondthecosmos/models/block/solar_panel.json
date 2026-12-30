@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/solar_panel_top",
+    "top": "beyondthecosmos:block/solar_panel_top",
+    "back": "beyondthecosmos:block/solar_panel_back",
+    "edge": "beyondthecosmos:block/solar_panel_edge"
+  },
+  "elements": [
+    {"from": [0, 0, 0], "to": [16, 3, 16],
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#top"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#back", "cullface": "down"},
+        "north": {"uv": [0, 0, 16, 3], "texture": "#edge", "cullface": "north"},
+        "south": {"uv": [0, 0, 16, 3], "texture": "#edge", "cullface": "south"},
+        "west": {"uv": [0, 0, 16, 3], "texture": "#edge", "cullface": "west"},
+        "east": {"uv": [0, 0, 16, 3], "texture": "#edge", "cullface": "east"}
+      }}
+  ]
+}

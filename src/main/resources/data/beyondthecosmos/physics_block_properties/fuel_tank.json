@@ -1,0 +1,14 @@
+{
+  "selector": "beyondthecosmos:fuel_tank",
+  "properties": { "sable:mass": 0.25 },
+  "overrides": {
+    "fill=1": { "sable:mass": 0.28125 },
+    "fill=2": { "sable:mass": 0.3125 },
+    "fill=3": { "sable:mass": 0.34375 },
+    "fill=4": { "sable:mass": 0.375 },
+    "fill=5": { "sable:mass": 0.40625 },
+    "fill=6": { "sable:mass": 0.4375 },
+    "fill=7": { "sable:mass": 0.46875 },
+    "fill=8": { "sable:mass": 0.5 }
+  }
+}

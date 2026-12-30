@@ -1,0 +1,8 @@
+{
+  "structures": [
+    { "structure": "beyondthecosmos:cluster_top", "weight": 3 },
+    { "structure": "beyondthecosmos:cluster_middle", "weight": 2 },
+    { "structure": "beyondthecosmos:cluster_deep", "weight": 2 }
+  ],
+  "placement": { "type": "minecraft:random_spread", "spacing": 8, "separation": 3, "salt": 1126211 }
+}

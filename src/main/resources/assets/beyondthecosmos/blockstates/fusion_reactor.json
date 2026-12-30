@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "lamp=off": { "model": "beyondthecosmos:block/fusion_reactor_off" },
+    "lamp=run": { "model": "beyondthecosmos:block/fusion_reactor_run" },
+    "lamp=idle": { "model": "beyondthecosmos:block/fusion_reactor_idle" }
+  }
+}

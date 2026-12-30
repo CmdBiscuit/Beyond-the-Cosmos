@@ -1,0 +1,14 @@
+{
+  "selector": "beyondthecosmos:monopropellant_tank",
+  "properties": { "sable:mass": 0.25 },
+  "overrides": {
+    "fill=1": { "sable:mass": 0.65 },
+    "fill=2": { "sable:mass": 1.05 },
+    "fill=3": { "sable:mass": 1.45 },
+    "fill=4": { "sable:mass": 1.85 },
+    "fill=5": { "sable:mass": 2.25 },
+    "fill=6": { "sable:mass": 2.65 },
+    "fill=7": { "sable:mass": 3.05 },
+    "fill=8": { "sable:mass": 3.45 }
+  }
+}

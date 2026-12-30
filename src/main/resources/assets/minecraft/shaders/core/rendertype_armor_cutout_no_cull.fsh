@@ -1,0 +1,33 @@
+#version 150
+
+#moj_import <fog.glsl>
+#moj_import <beyondthecosmos_space.glsl>
+
+uniform sampler2D Sampler0;
+
+uniform vec4 ColorModulator;
+uniform float FogStart;
+uniform float FogEnd;
+uniform vec4 FogColor;
+
+in float vertexDistance;
+in vec4 vertexColor;
+in vec2 texCoord0;
+in vec4 btcColor;
+in vec3 btcBlock;
+in vec3 btcNormal;
+in vec3 btcPos;
+in vec2 texCoord1;
+
+out vec4 fragColor;
+
+void main() {
+    vec4 color = texture(Sampler0, texCoord0) * vertexColor * ColorModulator;
+    if (color.a < 0.1) {
+        discard;
+    }
+    if (btc_space()) {
+        color.rgb *= btc_space_light(btcBlock, btcNormal, btcPos);
+    }
+    fragColor = linear_fog(color, vertexDistance, FogStart, FogEnd, FogColor);
+}

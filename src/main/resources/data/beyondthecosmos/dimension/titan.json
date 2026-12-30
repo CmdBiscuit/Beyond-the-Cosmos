@@ -1,0 +1,20 @@
+{
+  "type": "beyondthecosmos:titan",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:titan",
+      "biomes": {
+      "sea": "beyondthecosmos:titan_sea",
+      "lake": "beyondthecosmos:titan_lake",
+      "shore": "beyondthecosmos:titan_shore",
+      "dunes": "beyondthecosmos:titan_dunes",
+      "plains": "beyondthecosmos:titan_plains",
+      "pebbles": "beyondthecosmos:titan_pebbles",
+      "xanadu": "beyondthecosmos:titan_xanadu",
+      "mountains": "beyondthecosmos:titan_mountains"
+      }
+    },
+    "settings": "beyondthecosmos:titan"
+  }
+}

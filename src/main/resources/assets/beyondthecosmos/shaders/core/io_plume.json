@@ -1,0 +1,216 @@
+{
+    "vertex":  "beyondthecosmos:io_plume",
+    "fragment":  "beyondthecosmos:io_plume",
+    "samplers":  [
+                     {
+                         "name":  "DepthSampler"
+                     }
+                 ],
+    "uniforms":  [
+                     {
+                         "count":  16,
+                         "values":  [
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ],
+                         "name":  "ModelViewMat",
+                         "type":  "matrix4x4"
+                     },
+                     {
+                         "count":  16,
+                         "values":  [
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ],
+                         "name":  "ProjMat",
+                         "type":  "matrix4x4"
+                     },
+                     {
+                         "count":  4,
+                         "values":  [
+                                        1,
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                         "name":  "ColorModulator",
+                         "type":  "float"
+                     },
+                     {
+                         "count":  3,
+                         "values":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                         "name":  "BoxMin",
+                         "type":  "float"
+                     },
+                     {
+                         "count":  3,
+                         "values":  [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                         "name":  "BoxMax",
+                         "type":  "float"
+                     },
+                     {
+                         "count":  3,
+                         "values":  [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                         "name":  "Base",
+                         "type":  "float"
+                     },
+                     {
+                         "count":  3,
+                         "values":  [
+                                        3,
+                                        40,
+                                        1
+                                    ],
+                         "name":  "Shape",
+                         "type":  "float"
+                     },
+                     {
+                         "count":  1,
+                         "values":  [
+                                        0
+                                    ],
+                         "name":  "Time",
+                         "type":  "float"
+                     },
+                     {
+                         "count":  3,
+                         "values":  [
+                                        0,
+                                        1,
+                                        0
+                                    ],
+                         "name":  "SunDir",
+                         "type":  "float"
+                     },
+                     {
+                         "count":  1,
+                         "values":  [
+                                        1
+                                    ],
+                         "name":  "Light",
+                         "type":  "float"
+                     },
+                     {
+                         "name":  "InvViewProj",
+                         "type":  "matrix4x4",
+                         "count":  16,
+                         "values":  [
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1,
+                                        0,
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                     },
+                     {
+                         "name":  "TargetSize",
+                         "type":  "float",
+                         "count":  2,
+                         "values":  [
+                                        1,
+                                        1
+                                    ]
+                     },
+                     {
+                         "name":  "Seed",
+                         "type":  "float",
+                         "count":  1,
+                         "values":  [
+                                        0
+                                    ]
+                     },
+                     {
+                         "name":  "Kind",
+                         "type":  "float",
+                         "count":  1,
+                         "values":  [
+                                        0
+                                    ]
+                     },
+                     {
+                         "name":  "Scale",
+                         "type":  "float",
+                         "count":  1,
+                         "values":  [
+                                        1
+                                    ]
+                     },
+                     {
+                         "name":  "Night",
+                         "type":  "float",
+                         "count":  1,
+                         "values":  [
+                                        0.05
+                                    ]
+                     },
+                     {
+                         "name":  "Curve",
+                         "type":  "float",
+                         "count":  3,
+                         "values":  [
+                                        0,
+                                        0,
+                                        64
+                                    ]
+                     },
+                     {
+                         "name":  "Horizon",
+                         "type":  "float",
+                         "count":  1,
+                         "values":  [
+                                        -1
+                                    ]
+                     }
+                 ]
+}

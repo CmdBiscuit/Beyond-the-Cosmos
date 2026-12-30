@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "bright_moon_regolith",
+  "model_identifier": "beyondthecosmos:bright_moon_regolith",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "bright_moon_regolith",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "f7155641-1a32-3c97-beee-5ad45e02c9c4"
+    }
+  ],
+  "outliner": ["f7155641-1a32-3c97-beee-5ad45e02c9c4"],
+  "textures": [
+    {
+      "name": "bright_moon_regolith.png",
+      "id": "0",
+      "uuid": "4bb0e23c-a58f-3f22-8d40-c8cdbed72731",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAuklEQVR4Xm2SQQ6DMBAD8/CKF1Tcq5yr3Ct+UPGvOjga3IBkhY1jrzdAqfVltPbWuu/fdX1CJiwoflwhPo/cRUzJfaq37YNBp4JbnIb02HDbqBvELstDcBvS5XEjGK3FItRmVUvtEHq7GCMlHGhPBvpojIQUtdbpyOaR4A030ZrtcXYDcwvSUVOwHZdONzo+gofMFj3B7NXm8dJzJiTq8UfdqoeBdFguMKkbv0Z6Jr9DaPFnSAW8wWv4ARguy++Ed0ODAAAAAElFTkSuQmCC"
+    }
+  ]
+}

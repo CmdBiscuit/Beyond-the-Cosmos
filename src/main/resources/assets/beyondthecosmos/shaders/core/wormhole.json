@@ -1,0 +1,25 @@
+{
+    "vertex": "beyondthecosmos:wormhole",
+    "fragment": "beyondthecosmos:wormhole",
+    "samplers": [
+        { "name": "Sampler0" },
+        { "name": "Sampler1" },
+        { "name": "Sampler2" },
+        { "name": "Sampler3" },
+        { "name": "Sampler4" },
+        { "name": "Sampler5" },
+        { "name": "Sampler6" }
+    ],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ColorModulator", "type": "float", "count": 4, "values": [1, 1, 1, 1] },
+        { "name": "MouthCenter", "type": "float", "count": 3, "values": [0, 0, -10] },
+        { "name": "MouthRadius", "type": "float", "count": 1, "values": [1] },
+        { "name": "MouthFrame", "type": "matrix3x3", "count": 9, "values": [1, 0, 0, 0, 1, 0, 0, 0, 1] },
+        { "name": "ViewToFar", "type": "matrix3x3", "count": 9, "values": [1, 0, 0, 0, 1, 0, 0, 0, 1] },
+        { "name": "LightDir", "type": "float", "count": 3, "values": [0, 1, 0] },
+        { "name": "Cube", "type": "float", "count": 1, "values": [0] },
+        { "name": "Behind", "type": "float", "count": 1, "values": [0] }
+    ]
+}

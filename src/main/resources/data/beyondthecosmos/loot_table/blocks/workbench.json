@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:block",
+  "pools": [{ "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:workbench" }],
+    "conditions": [
+      { "condition": "minecraft:block_state_property", "block": "beyondthecosmos:workbench", "properties": { "half": "vise" } },
+      { "condition": "minecraft:survives_explosion" }] }]
+}

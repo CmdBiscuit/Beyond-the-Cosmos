@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "engines",
+  "ingredients": [
+    { "item": "beyondthecosmos:superalloy_ingot", "count": 5 },
+    { "item": "beyondthecosmos:medium_thruster", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_heavy_thruster",
+  "result": { "id": "beyondthecosmos:heavy_thruster", "count": 1 }
+}

@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "mare_regolith",
+  "model_identifier": "beyondthecosmos:mare_regolith",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "mare_regolith",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "ef710424-ebd4-3b17-869d-1d88bf1d247b"
+    }
+  ],
+  "outliner": ["ef710424-ebd4-3b17-869d-1d88bf1d247b"],
+  "textures": [
+    {
+      "name": "mare_regolith.png",
+      "id": "0",
+      "uuid": "46e03cc2-f599-3451-bb5b-c11dc58f1599",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAu0lEQVR4XnWRQQ7CMAwE+7ZKXCuu4dzeEeIJXJB4dB0mTEwKkgVbe9fe2FMpF2NZzhHgbV3JWAJMohzBvt+uAV7PR9b/FcCgpLgJBp41QLBjCBqG1Al28heBUT5viGqdEH/yjNw12PN8AnQBNS3ZAna3lCcc5xB0QdMfnWUqc5IVT9t7faj1M5zPZJ2QV8TLjJ8+m8A94EFSPlkTwB6yhL0ww+fXpc0ONtTXO2Sj8rIrMOziHbIr8dFqMHdmLhRqKaYQmQAAAABJRU5ErkJggg=="
+    }
+  ]
+}

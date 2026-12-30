@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "beyondthecosmos:frozen_oxygen", "count": 5 },
+    { "item": "beyondthecosmos:titanium_tanks", "count": 1 },
+    { "item": "beyondthecosmos:titanium_ingot", "count": 3 }
+  ],
+  "result": { "id": "beyondthecosmos:cryogenic_tanks", "count": 1 }
+}

@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "all": "beyondthecosmos:block/martian_sand"
+  },
+  "parent": "minecraft:block/cube_all"
+}

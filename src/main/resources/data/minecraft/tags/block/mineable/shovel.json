@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "beyondthecosmos:moon_regolith",
+    "beyondthecosmos:mare_regolith",
+    "beyondthecosmos:bright_moon_regolith",
+    "beyondthecosmos:martian_sand",
+    "beyondthecosmos:venusian_regolith",
+    "beyondthecosmos:mercurian_regolith",
+    "beyondthecosmos:bright_mercurian_regolith",
+    "beyondthecosmos:ice_regolith",
+    "beyondthecosmos:dusky_ice_regolith",
+    "beyondthecosmos:cassini_dust",
+    "beyondthecosmos:sulphur_regolith",
+    "beyondthecosmos:red_sulphur",
+    "beyondthecosmos:sulphur_frost",
+    "beyondthecosmos:dark_regolith",
+    "beyondthecosmos:callistan_dust",
+    "beyondthecosmos:organic_sand",
+    "beyondthecosmos:ice_pebbles",
+    "beyondthecosmos:tholin_mud",
+    "beyondthecosmos:tidal_silt",
+    "beyondthecosmos:shoal_sand",
+    "beyondthecosmos:ochre_sand"
+  ]
+}

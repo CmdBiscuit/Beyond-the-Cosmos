@@ -1,0 +1,15 @@
+{
+  "dimension": "beyondthecosmos:panurge",
+  "priority": 100,
+  "base_gravity": [0.0, -8.8, 0.0],
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {"altitude": -64.0, "value": 0.45, "slope": 0.0},
+    {"altitude": 90.0, "value": 0.35, "slope": -0.00117},
+    {"altitude": 300.0, "value": 0.174, "slope": -0.00058},
+    {"altitude": 550.0, "value": 0.0755, "slope": -0.00025},
+    {"altitude": 800.0, "value": 0.0328, "slope": -0.00011},
+    {"altitude": 1024.0, "value": 0.0, "slope": 0.0}
+  ],
+  "universal_drag": 0.09
+}

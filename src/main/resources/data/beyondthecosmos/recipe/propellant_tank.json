@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "minecraft:iron_ingot", "count": 7 },
+    { "item": "minecraft:orange_dye", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:propellant_tank", "count": 1 }
+}

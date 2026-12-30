@@ -1,0 +1,11 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"create"}],
+  "type": "beyondthecosmos:workbench",
+  "tab": "landing",
+  "ingredients": [
+    { "tag": "minecraft:coals", "count": 3 },
+    { "item": "minecraft:brick", "count": 3 },
+    { "item": "create:iron_sheet", "count": 3 }
+  ],
+  "result": { "id": "beyondthecosmos:heat_shield", "count": 6 }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "beyondthecosmos:block/supersonic_drogue_chute_base_closed",
+  "textures": { "cover": "beyondthecosmos:block/supersonic_drogue_chute_cover_armed" }
+}

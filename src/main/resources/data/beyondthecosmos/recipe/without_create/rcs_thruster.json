@@ -1,0 +1,10 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:not","value":{"type":"neoforge:mod_loaded","modid":"create"}}],
+  "type": "beyondthecosmos:workbench",
+  "tab": "engines",
+  "ingredients": [
+    { "item": "minecraft:copper_ingot", "count": 4 },
+    { "item": "minecraft:iron_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:rcs_thruster", "count": 2 }
+}

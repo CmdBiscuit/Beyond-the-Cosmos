@@ -1,0 +1,57 @@
+profile.LIGHT=Light
+profile.BALANCED=Balanced
+profile.QUALITY=Quality
+profile.REALISTIC=Realistic
+profile.comment=Light keeps a 240 Hz screen full on a fast card. Balanced: 144 fps and up. Quality: 60 to 100. Realistic: everything at its best (50 fps and up).
+
+option.LOOK=Look
+option.LOOK.comment=Realistic: a neutral camera. Cinematic: warmer light, cooler shade, more contrast and glow, darker corners.
+value.LOOK.0=Realistic
+value.LOOK.1=Cinematic
+option.EXPOSURE=Exposure
+option.EXPOSURE.comment=Brighter or darker, in stops.
+
+screen.SHADOWS=Shadows
+option.shadowMapResolution=Shadow detail
+option.shadowDistance=Shadow distance
+option.SHADOW_FILTER=Shadow edges
+option.SHADOW_FILTER.comment=True penumbrae: sharp at the foot of a wall, softer further off, as wide as the Sun's disc makes them (wider on Mercury).
+value.SHADOW_FILTER.0=Sharp
+value.SHADOW_FILTER.1=Soft
+value.SHADOW_FILTER.2=True penumbrae
+value.SHADOW_FILTER.3=True penumbrae, finer
+option.sunPathRotation=Earth's sun path tilt
+
+screen.WATER=Water
+option.WATER_REFLECTIONS=Reflections
+option.WATER_REFLECTIONS.comment=Off reflects only the sky; higher settings also what is on screen, more exactly.
+value.WATER_REFLECTIONS.0=Sky only
+value.WATER_REFLECTIONS.1=Low
+value.WATER_REFLECTIONS.2=Medium
+value.WATER_REFLECTIONS.3=High
+option.WATER_WAVES=Waves
+value.WATER_WAVES.0=Flat
+value.WATER_WAVES.1=Low
+value.WATER_WAVES.2=Medium
+value.WATER_WAVES.3=High
+
+screen.AIR=Sky and air
+option.SKY_QUALITY=Earth's sky
+option.SKY_QUALITY.comment=Scattered: sunlight through a real atmosphere (blue overhead, red at sunset, Earth's shadow rising at dusk).
+value.SKY_QUALITY.0=Quick
+value.SKY_QUALITY.1=Scattered
+value.SKY_QUALITY.2=Scattered, finer
+option.LIGHT_SHAFTS=Light shafts
+value.LIGHT_SHAFTS.0=Off
+value.LIGHT_SHAFTS.1=Low
+value.LIGHT_SHAFTS.2=Medium
+value.LIGHT_SHAFTS.3=High
+value.LIGHT_SHAFTS.4=Ultra
+option.SHAFT_STRENGTH=Light shaft strength
+
+screen.GLOW=Bloom and glare
+option.BLOOM_QUALITY=Bloom quality
+value.BLOOM_QUALITY.1=Low
+value.BLOOM_QUALITY.2=Medium
+value.BLOOM_QUALITY.3=High
+option.BLOOM_STRENGTH=Bloom strength

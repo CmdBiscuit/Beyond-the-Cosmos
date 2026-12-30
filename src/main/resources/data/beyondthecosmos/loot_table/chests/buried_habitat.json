@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:perchlorate", "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 6 } }] }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:blueprint_solid_rocket_booster" }] },
+    { "rolls": { "type": "minecraft:uniform", "min": 3, "max": 5 }, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:perchlorate", "weight": 10, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 8 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:oxygen_candle", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 4 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:oxygen_tank", "weight": 4 }, { "type": "minecraft:item", "name": "minecraft:bread", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 5 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:titanium_ingot", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 3 } }] }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "minecraft:written_book", "functions": [
+    { "function": "minecraft:set_book_cover", "title": "Habitat Redsand journal", "author": "Dr. M. Varga", "generation": 2 },
+    { "function": "minecraft:set_written_book_pages", "pages": [{ "translate": "log.beyondthecosmos.buried_habitat.1" }, { "translate": "log.beyondthecosmos.buried_habitat.2" }, { "translate": "log.beyondthecosmos.buried_habitat.3" }], "mode": "replace_all" }
+  ] }] }
+  ],
+  "random_sequence": "beyondthecosmos:chests/buried_habitat"
+}

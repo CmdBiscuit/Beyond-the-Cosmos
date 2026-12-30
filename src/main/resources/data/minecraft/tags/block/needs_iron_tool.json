@@ -1,0 +1,12 @@
+{
+    "replace":  false,
+    "values":  [
+                   "beyondthecosmos:nickel_ore",
+                   "beyondthecosmos:deepslate_nickel_ore",
+                   "beyondthecosmos:ilmenite_ore",
+                   "beyondthecosmos:metal_frost",
+                   "beyondthecosmos:iridium_ore",
+                   "beyondthecosmos:meteoric_iron",
+                   "beyondthecosmos:helium3_frost"
+               ]
+}

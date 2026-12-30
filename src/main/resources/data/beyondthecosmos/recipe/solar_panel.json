@@ -1,0 +1,12 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "power",
+  "ingredients": [
+    { "item": "minecraft:glass_pane", "count": 3 },
+    { "item": "minecraft:lapis_lazuli", "count": 2 },
+    { "item": "minecraft:redstone", "count": 1 },
+    { "item": "minecraft:iron_ingot", "count": 2 },
+    { "item": "minecraft:copper_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:solar_panel", "count": 2 }
+}

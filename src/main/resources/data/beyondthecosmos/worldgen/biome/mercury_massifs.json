@@ -1,0 +1,6 @@
+{
+  "carvers": {}, "downfall": 0, "temperature": 2.0,
+  "effects": { "fog_color": 0, "sky_color": 0, "water_color": 4159204, "water_fog_color": 329011 },
+  "features": [[], [], [], [], [], [], ["beyondthecosmos:ore_veins"], [], [], [], []],
+  "has_precipitation": false, "spawn_costs": {}, "spawners": {}
+}

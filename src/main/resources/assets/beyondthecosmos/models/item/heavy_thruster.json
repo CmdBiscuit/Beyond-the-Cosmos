@@ -1,0 +1,7 @@
+{
+  "__comment": "In the inventory the engine points down, its bell under it, as the basic thruster does; smaller, so its longer bell fits.",
+  "parent": "beyondthecosmos:block/heavy_thruster",
+  "display": {
+    "gui": { "rotation": [-80, 0, 225], "translation": [0, 2, 0], "scale": [0.42, 0.42, 0.42] }
+  }
+}

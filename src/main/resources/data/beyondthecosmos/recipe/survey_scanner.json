@@ -1,0 +1,11 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "control",
+  "ingredients": [
+    { "item": "beyondthecosmos:nickel_ingot", "count": 6 },
+    { "item": "minecraft:redstone", "count": 1 },
+    { "item": "minecraft:compass", "count": 1 },
+    { "item": "minecraft:glass_pane", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:survey_scanner", "count": 1 }
+}

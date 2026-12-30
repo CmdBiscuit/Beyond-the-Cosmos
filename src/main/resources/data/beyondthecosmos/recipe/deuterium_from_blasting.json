@@ -1,0 +1,1 @@
+{ "type": "minecraft:blasting", "category": "misc", "ingredient": { "item": "beyondthecosmos:heavy_ice" }, "result": { "id": "beyondthecosmos:deuterium" }, "experience": 0.5, "cookingtime": 100 }

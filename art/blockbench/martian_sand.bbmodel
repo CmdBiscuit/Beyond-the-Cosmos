@@ -1,0 +1,114 @@
+{
+  "name": "martian_sand",
+  "model_identifier": "beyondthecosmos:martian_sand",
+  "textures": [
+    {
+      "namespace": "beyondthecosmos",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADVSURBVDhPbZIhEkIxDER7MgQKheQIKBwOy3VwOBySU8FsZl7mTfgikzS73W7Trvft+H1dDxWP867y87KvHAycHhzwNYmQ3Zs4veQSmBtTf+6nqpMTwcDjogWyMOgTstHrcMJPBEvuK0zbc5N75iwPbIswN1PjuhwgMmO+hq9ELEDszo3JDI15wUmvBOyAk2ZvukL07wrcjROmgE9PvTnE9PgHM8xP3Q4g8HEsaldYbwcMxj+Op0PQJ1q4P5JnAACJ8NrCLUBAmrVtO+oZWWDdVj0Hc8B/LkJ1ep1BUfIAAAAASUVORK5CYII=",
+      "id": "0",
+      "height": 16,
+      "folder": "block",
+      "name": "martian_sand.png",
+      "uuid": "94c9089a-41ce-49ae-294a-24f3f0d2b866",
+      "width": 16,
+      "render_mode": "default",
+      "particle": true
+    }
+  ],
+  "elements": [
+    {
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "name": "martian_sand",
+      "color": 0,
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "autouv": 0,
+      "uuid": "f6813f3f-30f7-aafb-bc6b-e5fa620344c3",
+      "from": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "outliner": [
+    "f6813f3f-30f7-aafb-bc6b-e5fa620344c3"
+  ],
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "meta": {
+    "box_uv": false,
+    "model_format": "java_block",
+    "format_version": "4.10"
+  }
+}

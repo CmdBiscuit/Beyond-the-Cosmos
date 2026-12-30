@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "minecraft:white_wool", "count": 7 },
+    { "item": "minecraft:redstone", "count": 1 },
+    { "item": "beyondthecosmos:oxygen_tank", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:space_suit_torso", "count": 1 }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "materials",
+  "ingredients": [
+    { "item": "beyondthecosmos:nickel_ingot", "count": 3 },
+    { "item": "beyondthecosmos:iridium_ingot", "count": 1 },
+    { "item": "minecraft:blaze_powder", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:superalloy_ingot", "count": 3 }
+}

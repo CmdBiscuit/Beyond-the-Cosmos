@@ -1,0 +1,30 @@
+{
+    "vertex": "beyondthecosmos:ice_rings",
+    "fragment": "beyondthecosmos:ice_rings",
+    "samplers": [
+        { "name": "Sampler0" },
+        { "name": "Sampler1" }
+    ],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ColorModulator", "type": "float", "count": 4, "values": [1, 1, 1, 1] },
+        { "name": "RingCenter", "type": "float", "count": 3, "values": [0, 0, -100] },
+        { "name": "RingNormal", "type": "float", "count": 3, "values": [0, 1, 0] },
+        { "name": "SunDir", "type": "float", "count": 3, "values": [0, 1, 0] },
+        { "name": "BodyFrame", "type": "matrix3x3", "count": 9, "values": [1, 0, 0, 0, 1, 0, 0, 0, 1] },
+        { "name": "Radius", "type": "float", "count": 1, "values": [1] },
+        { "name": "Strength", "type": "float", "count": 1, "values": [1] },
+        { "name": "Strip", "type": "float", "count": 2, "values": [1.2, 1.2] },
+        { "name": "Tint", "type": "float", "count": 3, "values": [1, 1, 1] },
+        { "name": "Blocks", "type": "float", "count": 1, "values": [1] },
+        { "name": "Near", "type": "float", "count": 4, "values": [0, 0, 0, 0] },
+        { "name": "Local", "type": "float", "count": 4, "values": [0, 0, 0, 0] },
+        { "name": "Cell", "type": "float", "count": 4, "values": [0, 0, 0, 0] },
+        { "name": "Along", "type": "float", "count": 3, "values": [1, 0, 0] },
+        { "name": "Outward", "type": "float", "count": 3, "values": [0, 0, 1] },
+        { "name": "PixelAngle", "type": "float", "count": 1, "values": [0.0015] },
+        { "name": "Census", "type": "float", "count": 1, "values": [0] },
+        { "name": "HalfView", "type": "float", "count": 4, "values": [0, 0, 1, 1] }
+    ]
+}

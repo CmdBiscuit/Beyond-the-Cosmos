@@ -1,0 +1,21 @@
+{
+  "__comment": "Standing up, ring up, as one is laid on top of a craft.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "beyondthecosmos:block/docking_port_front",
+    "back": "beyondthecosmos:block/stack_decoupler_back",
+    "side": "beyondthecosmos:block/docking_port_side",
+    "particle": "beyondthecosmos:block/docking_port_side"
+  },
+  "elements": [{
+    "from": [0, 0, 0], "to": [16, 16, 16],
+    "faces": {
+      "up": { "uv": [0, 0, 16, 16], "texture": "#front" },
+      "down": { "uv": [0, 0, 16, 16], "texture": "#back" },
+      "north": { "uv": [0, 0, 16, 16], "texture": "#side" },
+      "south": { "uv": [0, 0, 16, 16], "texture": "#side" },
+      "east": { "uv": [0, 0, 16, 16], "texture": "#side" },
+      "west": { "uv": [0, 0, 16, 16], "texture": "#side" }
+    }
+  }]
+}

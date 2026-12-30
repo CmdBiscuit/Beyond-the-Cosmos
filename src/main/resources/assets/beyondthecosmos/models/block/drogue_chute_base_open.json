@@ -1,0 +1,29 @@
+{
+  "__comment": "The drogue chute, opened (its mouth bare), standing out north from a hull to its south (the blockstates turn it). Written by tools/ParachuteModelMaker.java.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/drogue_chute_side",
+    "plate": "beyondthecosmos:block/parachute_plate",
+    "side": "beyondthecosmos:block/drogue_chute_side",
+    "mouth": "beyondthecosmos:block/parachute_open"
+  },
+  "elements": [
+    { "__comment": "mount plate", "from": [2, 2, 14], "to": [14, 14, 16],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#plate" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#plate", "cullface": "south" },
+        "east": { "uv": [0, 2, 2, 14], "texture": "#plate" },
+        "west": { "uv": [0, 2, 2, 14], "texture": "#plate" },
+        "up": { "uv": [2, 0, 14, 2], "texture": "#plate" },
+        "down": { "uv": [2, 0, 14, 2], "texture": "#plate" }
+      } },
+    { "__comment": "canister", "from": [3, 3, 8], "to": [13, 13, 14],
+      "faces": {
+        "north": { "uv": [3, 3, 13, 13], "texture": "#mouth" },
+        "up": { "uv": [3, 0, 13, 6], "texture": "#side" },
+        "down": { "uv": [3, 0, 13, 6], "texture": "#side", "rotation": 180 },
+        "east": { "uv": [3, 0, 13, 6], "texture": "#side", "rotation": 90 },
+        "west": { "uv": [3, 0, 13, 6], "texture": "#side", "rotation": 270 }
+      } }
+  ]
+}

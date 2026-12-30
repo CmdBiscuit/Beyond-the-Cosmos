@@ -1,0 +1,16 @@
+{
+  "dimension": "beyondthecosmos:jupiter",
+  "priority": 100,
+  "base_gravity": [0.0, -8.8, 0.0],
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {"altitude": -2032.0, "value": 78.7806, "slope": -0.164126},
+    {"altitude": -1500.0, "value": 26.0062, "slope": -0.054179},
+    {"altitude": -1040.0, "value": 9.9742, "slope": -0.020780},
+    {"altitude": -420.0, "value": 2.7410, "slope": -0.005710},
+    {"altitude": 64.0, "value": 1.0000, "slope": -0.002083},
+    {"altitude": 600.0, "value": 0.3274, "slope": -0.000772},
+    {"altitude": 1024.0, "value": 0.0, "slope": -0.000772}
+  ],
+  "universal_drag": 0.09
+}

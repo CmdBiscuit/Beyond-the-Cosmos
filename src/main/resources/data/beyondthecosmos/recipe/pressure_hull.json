@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "structure",
+  "ingredients": [
+    { "item": "beyondthecosmos:lead_ingot", "count": 4 },
+    { "item": "beyondthecosmos:titanium_ingot", "count": 4 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_pressure_hull",
+  "result": { "id": "beyondthecosmos:pressure_hull", "count": 8 }
+}

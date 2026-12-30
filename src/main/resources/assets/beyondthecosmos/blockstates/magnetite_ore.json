@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      { "model": "beyondthecosmos:block/magnetite_ore", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/magnetite_ore", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/magnetite_ore", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/magnetite_ore", "weight": 1, "y": 270 },
+      { "model": "beyondthecosmos:block/magnetite_ore_2", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/magnetite_ore_2", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/magnetite_ore_2", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/magnetite_ore_2", "weight": 1, "y": 270 },
+      { "model": "beyondthecosmos:block/magnetite_ore_3", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/magnetite_ore_3", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/magnetite_ore_3", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/magnetite_ore_3", "weight": 1, "y": 270 },
+      { "model": "beyondthecosmos:block/magnetite_ore_4", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/magnetite_ore_4", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/magnetite_ore_4", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/magnetite_ore_4", "weight": 1, "y": 270 }
+    ]
+  }
+}

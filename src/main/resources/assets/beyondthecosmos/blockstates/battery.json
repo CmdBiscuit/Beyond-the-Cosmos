@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "level=0": { "model": "beyondthecosmos:block/battery_0" },
+    "level=1": { "model": "beyondthecosmos:block/battery_1" },
+    "level=2": { "model": "beyondthecosmos:block/battery_2" },
+    "level=3": { "model": "beyondthecosmos:block/battery_3" },
+    "level=4": { "model": "beyondthecosmos:block/battery_4" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "landing",
+  "ingredients": [
+    { "item": "beyondthecosmos:titanium_ingot", "count": 6 },
+    { "item": "minecraft:piston", "count": 2 },
+    { "item": "beyondthecosmos:superalloy_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:large_landing_strut", "count": 1 }
+}

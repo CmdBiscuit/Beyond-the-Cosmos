@@ -1,0 +1,86 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "beyondthecosmos:block/venusian_tessera",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_2",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_2",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_2",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_2",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_3",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_3",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_3",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_3",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_4",
+        "weight": 1,
+        "y": 0
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_4",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_4",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "beyondthecosmos:block/venusian_tessera_4",
+        "weight": 1,
+        "y": 270
+      }
+    ]
+  }
+}

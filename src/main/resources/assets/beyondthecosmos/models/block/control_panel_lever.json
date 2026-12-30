@@ -1,0 +1,31 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "beyondthecosmos:block/control_panel_lever",
+    "lever": "beyondthecosmos:block/control_panel_lever"
+  },
+  "elements": [
+    {
+      "__comment": "The stem, standing in the desk's slot (the renderer tips it about its foot).",
+      "from": [10, 9, 5], "to": [11, 14, 6],
+      "faces": {
+        "north": { "uv": [0, 0, 1, 5], "texture": "#lever" },
+        "south": { "uv": [1, 0, 2, 5], "texture": "#lever" },
+        "east": { "uv": [2, 0, 3, 5], "texture": "#lever" },
+        "west": { "uv": [0, 0, 1, 5], "texture": "#lever" }
+      }
+    },
+    {
+      "__comment": "The knob.",
+      "from": [9.5, 13.5, 4.5], "to": [11.5, 15.5, 6.5],
+      "faces": {
+        "north": { "uv": [8, 0, 10, 2], "texture": "#lever" },
+        "south": { "uv": [10, 0, 12, 2], "texture": "#lever" },
+        "east": { "uv": [12, 0, 14, 2], "texture": "#lever" },
+        "west": { "uv": [8, 0, 10, 2], "texture": "#lever" },
+        "up": { "uv": [8, 0, 10, 2], "texture": "#lever" },
+        "down": { "uv": [12, 2, 14, 4], "texture": "#lever" }
+      }
+    }
+  ]
+}

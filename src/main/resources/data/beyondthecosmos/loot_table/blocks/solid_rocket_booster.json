@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:block",
+  "pools": [{ "rolls": 1, "conditions": [{ "condition": "minecraft:survives_explosion" }],
+    "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:solid_rocket_booster",
+      "functions": [{ "function": "minecraft:copy_state", "block": "beyondthecosmos:solid_rocket_booster", "properties": ["fuel"],
+        "conditions": [{ "condition": "minecraft:inverted", "term": { "condition": "minecraft:block_state_property", "block": "beyondthecosmos:solid_rocket_booster", "properties": { "fuel": "4" } } }] }] }] }],
+  "random_sequence": "beyondthecosmos:blocks/solid_rocket_booster"
+}

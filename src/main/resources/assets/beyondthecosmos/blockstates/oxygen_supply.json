@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "lamp=off,level=0": { "model": "beyondthecosmos:block/oxygen_supply_off_0" },
+    "lamp=off,level=1": { "model": "beyondthecosmos:block/oxygen_supply_off_1" },
+    "lamp=off,level=2": { "model": "beyondthecosmos:block/oxygen_supply_off_2" },
+    "lamp=off,level=3": { "model": "beyondthecosmos:block/oxygen_supply_off_3" },
+    "lamp=off,level=4": { "model": "beyondthecosmos:block/oxygen_supply_off_4" },
+    "lamp=sealed,level=0": { "model": "beyondthecosmos:block/oxygen_supply_sealed_0" },
+    "lamp=sealed,level=1": { "model": "beyondthecosmos:block/oxygen_supply_sealed_1" },
+    "lamp=sealed,level=2": { "model": "beyondthecosmos:block/oxygen_supply_sealed_2" },
+    "lamp=sealed,level=3": { "model": "beyondthecosmos:block/oxygen_supply_sealed_3" },
+    "lamp=sealed,level=4": { "model": "beyondthecosmos:block/oxygen_supply_sealed_4" },
+    "lamp=open,level=0": { "model": "beyondthecosmos:block/oxygen_supply_open_0" },
+    "lamp=open,level=1": { "model": "beyondthecosmos:block/oxygen_supply_open_1" },
+    "lamp=open,level=2": { "model": "beyondthecosmos:block/oxygen_supply_open_2" },
+    "lamp=open,level=3": { "model": "beyondthecosmos:block/oxygen_supply_open_3" },
+    "lamp=open,level=4": { "model": "beyondthecosmos:block/oxygen_supply_open_4" },
+    "lamp=leak,level=0": { "model": "beyondthecosmos:block/oxygen_supply_leak_0" },
+    "lamp=leak,level=1": { "model": "beyondthecosmos:block/oxygen_supply_leak_1" },
+    "lamp=leak,level=2": { "model": "beyondthecosmos:block/oxygen_supply_leak_2" },
+    "lamp=leak,level=3": { "model": "beyondthecosmos:block/oxygen_supply_leak_3" },
+    "lamp=leak,level=4": { "model": "beyondthecosmos:block/oxygen_supply_leak_4" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "beyondthecosmos:block/fusion_reactor_side_run",
+    "top": "beyondthecosmos:block/fusion_reactor_top",
+    "bottom": "beyondthecosmos:block/fusion_reactor_bottom"
+  }
+}

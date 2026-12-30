@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "mare_basalt",
+  "model_identifier": "beyondthecosmos:mare_basalt",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "mare_basalt",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "6afbbc08-9e87-3bec-a924-143cd990bbcc"
+    }
+  ],
+  "outliner": ["6afbbc08-9e87-3bec-a924-143cd990bbcc"],
+  "textures": [
+    {
+      "name": "mare_basalt.png",
+      "id": "0",
+      "uuid": "64ea7f10-0167-3573-bcf0-85f00718ef23",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAyklEQVR4XnWSsQrDMAxE9SWhHxA6h46mazqX0q1rpv7/0DPPOQ5DQRjJJ92dnFRrd8W23XQ+9l2h3CXo+/XkRlHArhlelovC3RDBVQDUqfbvsgDcAZCu0piiqAFUg5lSJ/cY6wrJQQL9ul6n3egcCt/jY+LsI0EZkb5DcucMZrwMncWcWeUEwKFn9ALDUtJn0k4zSNE2LNFnXc/Yvcv+pelLsrRuC5RDwYrtfDENmMJn4zuAWTcDInf3gVyR4TQwDQsd/9KEeSDvyX8yS9AP+JdUYAAAAABJRU5ErkJggg=="
+    }
+  ]
+}

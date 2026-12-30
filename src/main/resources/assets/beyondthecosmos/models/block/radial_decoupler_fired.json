@@ -1,0 +1,26 @@
+{
+  "__comment": "Fired: its striped plate gone with the booster. Stands out north: the plate fixed to the hull south, the pylon, and the striped plate a booster hangs on north.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "beyondthecosmos:block/radial_decoupler_front",
+    "back": "beyondthecosmos:block/radial_decoupler_back",
+    "body": "beyondthecosmos:block/radial_decoupler_body",
+    "scorch": "beyondthecosmos:block/radial_decoupler_scorch",
+    "particle": "beyondthecosmos:block/radial_decoupler_body"
+  },
+  "elements": [
+    { "from": [2, 2, 13], "to": [14, 14, 16], "faces": {
+        "south": { "uv": [2, 2, 14, 14], "texture": "#back", "cullface": "south" },
+        "north": { "uv": [2, 2, 14, 14], "texture": "#back" },
+        "east": { "uv": [0, 2, 3, 14], "texture": "#body" },
+        "west": { "uv": [13, 2, 16, 14], "texture": "#body" },
+        "up": { "uv": [2, 13, 14, 16], "texture": "#body" },
+        "down": { "uv": [2, 0, 14, 3], "texture": "#body" } } },
+    { "from": [5, 5, 3], "to": [11, 11, 13], "faces": {
+        "north": { "uv": [5, 5, 11, 11], "texture": "#scorch" },
+        "east": { "uv": [3, 5, 13, 11], "texture": "#body" },
+        "west": { "uv": [3, 5, 13, 11], "texture": "#body" },
+        "up": { "uv": [5, 3, 11, 13], "texture": "#body" },
+        "down": { "uv": [5, 3, 11, 13], "texture": "#body" } } }
+  ]
+}

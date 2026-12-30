@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "minecraft:white_wool", "count": 4 },
+    { "item": "minecraft:gold_ingot", "count": 1 },
+    { "item": "minecraft:glass_pane", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:space_suit_helmet", "count": 1 }
+}

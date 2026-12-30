@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "beyondthecosmos:block/landing_airbags" },
+    "facing=east": { "model": "beyondthecosmos:block/landing_airbags", "y": 90 },
+    "facing=south": { "model": "beyondthecosmos:block/landing_airbags", "y": 180 },
+    "facing=west": { "model": "beyondthecosmos:block/landing_airbags", "y": 270 },
+    "facing=down": { "model": "beyondthecosmos:block/landing_airbags", "x": 90 },
+    "facing=up": { "model": "beyondthecosmos:block/landing_airbags", "x": 270 }
+  }
+}

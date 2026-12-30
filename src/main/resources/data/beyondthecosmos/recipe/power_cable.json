@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "power",
+  "ingredients": [
+    { "item": "minecraft:dried_kelp", "count": 6 },
+    { "item": "minecraft:copper_ingot", "count": 3 }
+  ],
+  "result": { "id": "beyondthecosmos:power_cable", "count": 12 }
+}

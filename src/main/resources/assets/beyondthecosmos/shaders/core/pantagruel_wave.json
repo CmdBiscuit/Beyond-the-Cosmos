@@ -1,0 +1,27 @@
+{
+    "vertex": "beyondthecosmos:pantagruel_wave",
+    "fragment": "beyondthecosmos:pantagruel_wave",
+    "samplers": [
+        { "name": "DepthSampler" }
+    ],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ] },
+        { "name": "InvViewProj", "type": "matrix4x4", "count": 16, "values": [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ] },
+        { "name": "TargetSize", "type": "float", "count": 2, "values": [ 1, 1 ] },
+        { "name": "FogEnd", "type": "float", "count": 1, "values": [ 1 ] },
+        { "name": "Wave", "type": "float", "count": 3, "values": [ 1000, -2, 220 ] },
+        { "name": "Widths", "type": "float", "count": 2, "values": [ 70, 260 ] },
+        { "name": "Seconds", "type": "float", "count": 1, "values": [ 0 ] },
+        { "name": "EyeZ", "type": "float", "count": 1, "values": [ 0 ] },
+        { "name": "Underwater", "type": "float", "count": 1, "values": [ 0 ] },
+        { "name": "Spray", "type": "float", "count": 1, "values": [ 1 ] },
+        { "name": "Flat", "type": "float", "count": 1, "values": [ 0 ] },
+        { "name": "LightDir", "type": "float", "count": 3, "values": [ 0, 1, 0 ] },
+        { "name": "LightColour", "type": "float", "count": 3, "values": [ 1, 0.94, 0.84 ] },
+        { "name": "SkyColour", "type": "float", "count": 3, "values": [ 0.62, 0.74, 0.74 ] },
+        { "name": "Water", "type": "float", "count": 3, "values": [ 0.243, 0.431, 0.416 ] },
+        { "name": "Ambient", "type": "float", "count": 1, "values": [ 1 ] },
+        { "name": "Reach", "type": "float", "count": 2, "values": [ 4500, 6000 ] }
+    ]
+}

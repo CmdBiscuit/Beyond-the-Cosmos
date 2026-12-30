@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "beyondthecosmos:titanium_ingot", "count": 8 },
+    { "item": "beyondthecosmos:oxygen_tank", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:titanium_tanks", "count": 1 }
+}

@@ -1,0 +1,7 @@
+{
+  "__comment": "In the inventory the pod faces the eye a little from above and to the side, its four nozzles in a cross round it (the block model stands out north).",
+  "parent": "beyondthecosmos:block/titanium_rcs",
+  "display": {
+    "gui": { "rotation": [20, 200, 0], "translation": [0, 0, 0], "scale": [0.9, 0.9, 0.9] }
+  }
+}

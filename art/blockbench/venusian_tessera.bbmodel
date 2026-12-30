@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "venusian_tessera",
+  "model_identifier": "beyondthecosmos:venusian_tessera",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "venusian_tessera",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "2a3e30f1-2489-31a3-bc31-1c96365cc724"
+    }
+  ],
+  "outliner": ["2a3e30f1-2489-31a3-bc31-1c96365cc724"],
+  "textures": [
+    {
+      "name": "venusian_tessera.png",
+      "id": "0",
+      "uuid": "e91e6d9a-cb36-32ee-9f41-b5f128fb1488",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAyklEQVR4Xm2SMQoCUQxE/zmtbWzsFFvZWtha8ARecie8v4+4COGbxElmJjo+r8f6vH7fS9775ZSSnGbKNAWkHP07Iojldk4zL4krEiOF0wlA4OgwKU8x5ANEj3TkdL4YGKV2jbvlwV7ewQKggITa7GzlgQF4SVTY/eC2PDDaQQc9nXkOiIPNjmNKKEnr/pP1fZ1KMyUJBFql5lCSGynnWfOadJKeoHb+NYi/8jijfqYH13Qlzsj/c9Z1v3pCKoL1NMv0QYycWHc3qzc5N4QqV02lEQAAAABJRU5ErkJggg=="
+    }
+  ]
+}

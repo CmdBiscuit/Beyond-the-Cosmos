@@ -1,0 +1,16 @@
+{
+  "type": "beyondthecosmos:callisto",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:jupiter_moon",
+      "moon": "callisto",
+      "biomes": {
+        "callisto_fresh_ice": "beyondthecosmos:callisto_fresh_ice",
+        "basin": "beyondthecosmos:callisto_basin",
+        "dark_plains": "beyondthecosmos:callisto_dark_plains"
+      }
+    },
+    "settings": "beyondthecosmos:callisto"
+  }
+}

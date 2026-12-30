@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,fired=false": { "model": "beyondthecosmos:block/stack_decoupler" },
+    "facing=north,fired=true": { "model": "beyondthecosmos:block/stack_decoupler_fired" },
+    "facing=east,fired=false": { "model": "beyondthecosmos:block/stack_decoupler", "y": 90 },
+    "facing=east,fired=true": { "model": "beyondthecosmos:block/stack_decoupler_fired", "y": 90 },
+    "facing=south,fired=false": { "model": "beyondthecosmos:block/stack_decoupler", "y": 180 },
+    "facing=south,fired=true": { "model": "beyondthecosmos:block/stack_decoupler_fired", "y": 180 },
+    "facing=west,fired=false": { "model": "beyondthecosmos:block/stack_decoupler", "y": 270 },
+    "facing=west,fired=true": { "model": "beyondthecosmos:block/stack_decoupler_fired", "y": 270 },
+    "facing=down,fired=false": { "model": "beyondthecosmos:block/stack_decoupler", "x": 90 },
+    "facing=down,fired=true": { "model": "beyondthecosmos:block/stack_decoupler_fired", "x": 90 },
+    "facing=up,fired=false": { "model": "beyondthecosmos:block/stack_decoupler", "x": 270 },
+    "facing=up,fired=true": { "model": "beyondthecosmos:block/stack_decoupler_fired", "x": 270 }
+  }
+}

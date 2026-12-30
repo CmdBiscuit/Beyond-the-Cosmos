@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create:fluid_tank", "required": false },
+    { "id": "create:creative_fluid_tank", "required": false }
+  ]
+}

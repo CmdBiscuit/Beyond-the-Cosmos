@@ -1,0 +1,11 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"create"}],
+  "type": "beyondthecosmos:workbench",
+  "tab": "control",
+  "ingredients": [
+    { "item": "create:electron_tube", "count": 1 },
+    { "item": "create:brass_ingot", "count": 1 },
+    { "item": "minecraft:copper_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:thruster_linker", "count": 1 }
+}

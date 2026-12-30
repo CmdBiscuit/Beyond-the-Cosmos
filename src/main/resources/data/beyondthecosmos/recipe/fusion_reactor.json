@@ -1,0 +1,11 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "power",
+  "ingredients": [
+    { "item": "beyondthecosmos:magnetic_iron_ingot", "count": 4 },
+    { "item": "beyondthecosmos:superalloy_ingot", "count": 3 },
+    { "item": "minecraft:redstone_block", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_fusion_reactor",
+  "result": { "id": "beyondthecosmos:fusion_reactor", "count": 1 }
+}

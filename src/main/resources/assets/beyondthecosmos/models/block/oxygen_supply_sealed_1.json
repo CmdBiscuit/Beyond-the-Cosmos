@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "beyondthecosmos:block/oxygen_supply_sealed_1",
+    "top": "beyondthecosmos:block/oxygen_supply_top",
+    "bottom": "beyondthecosmos:block/oxygen_supply_bottom"
+  }
+}

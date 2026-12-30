@@ -1,0 +1,11 @@
+{
+  "multipart": [
+    { "apply": { "model": "beyondthecosmos:block/power_cable_core" } },
+    { "when": { "north": "true" }, "apply": { "model": "beyondthecosmos:block/power_cable_north" } },
+    { "when": { "east": "true" }, "apply": { "model": "beyondthecosmos:block/power_cable_east" } },
+    { "when": { "south": "true" }, "apply": { "model": "beyondthecosmos:block/power_cable_south" } },
+    { "when": { "west": "true" }, "apply": { "model": "beyondthecosmos:block/power_cable_west" } },
+    { "when": { "up": "true" }, "apply": { "model": "beyondthecosmos:block/power_cable_up" } },
+    { "when": { "down": "true" }, "apply": { "model": "beyondthecosmos:block/power_cable_down" } }
+  ]
+}

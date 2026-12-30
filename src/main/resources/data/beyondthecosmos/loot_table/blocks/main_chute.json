@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{
+      "type": "minecraft:alternatives",
+      "children": [
+        {
+          "__comment": "A used chute (open, cut or torn) stays used: it needs packing again with string.",
+          "type": "minecraft:item",
+          "name": "beyondthecosmos:main_chute",
+          "conditions": [{ "condition": "minecraft:any_of", "terms": [
+            { "condition": "minecraft:block_state_property", "block": "beyondthecosmos:main_chute", "properties": { "stage": "open" } },
+            { "condition": "minecraft:block_state_property", "block": "beyondthecosmos:main_chute", "properties": { "stage": "cut" } },
+            { "condition": "minecraft:block_state_property", "block": "beyondthecosmos:main_chute", "properties": { "stage": "torn" } }
+          ] }],
+          "functions": [{ "function": "minecraft:set_components", "components": { "minecraft:block_state": { "stage": "cut" } } }]
+        },
+        { "type": "minecraft:item", "name": "beyondthecosmos:main_chute" }
+      ]
+    }],
+    "conditions": [{ "condition": "minecraft:survives_explosion" }]
+  }]
+}

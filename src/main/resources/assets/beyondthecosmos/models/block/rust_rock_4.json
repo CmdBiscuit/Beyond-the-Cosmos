@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "beyondthecosmos:block/rust_rock_4"
+  }
+}

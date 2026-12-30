@@ -1,0 +1,16 @@
+{
+  "type": "beyondthecosmos:pantagruel",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:gargantua",
+      "planet": "pantagruel",
+      "biomes": {
+        "silt_flats": "beyondthecosmos:pantagruel_silt_flats",
+        "sandbars": "beyondthecosmos:pantagruel_sandbars",
+        "shoals": "beyondthecosmos:pantagruel_shoals"
+      }
+    },
+    "settings": "beyondthecosmos:pantagruel"
+  }
+}

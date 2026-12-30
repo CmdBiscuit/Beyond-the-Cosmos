@@ -1,0 +1,60 @@
+{
+  "__comment": "Written by tools/LandingStrutArt.java: the small side landing strut's bracket, its outside north (the leg and foot pad are drawn by LandingStrutRenderer).",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/landing_strut_side",
+    "side": "beyondthecosmos:block/landing_strut_side",
+    "plate": "beyondthecosmos:block/side_landing_strut_plate",
+    "leg": "beyondthecosmos:block/landing_strut_leg"
+  },
+  "elements": [
+    {
+      "__comment": "The mount plate on the hull; the groove down its face is where the leg lies folded.",
+      "from": [2, 2, 14], "to": [14, 14, 16],
+      "faces": {
+        "north": { "texture": "#plate" },
+        "south": { "texture": "#plate", "cullface": "south" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "__comment": "A lug of the hinge, beside the leg.",
+      "from": [4, 1, 9], "to": [6, 5, 14],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "__comment": "A lug of the hinge, beside the leg.",
+      "from": [10, 1, 9], "to": [12, 5, 14],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "__comment": "The hinge's pin, polished, through the lugs and the leg's top.",
+      "from": [3, 2, 10], "to": [13, 4, 12],
+      "faces": {
+        "north": { "uv": [7, 0, 9, 10], "rotation": 90, "texture": "#leg" },
+        "south": { "uv": [7, 0, 9, 10], "rotation": 90, "texture": "#leg" },
+        "up": { "uv": [7, 0, 9, 10], "rotation": 90, "texture": "#leg" },
+        "down": { "uv": [7, 0, 9, 10], "rotation": 90, "texture": "#leg" },
+        "east": { "uv": [7, 7, 9, 9], "texture": "#leg" },
+        "west": { "uv": [7, 7, 9, 9], "texture": "#leg" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "power",
+  "ingredients": [
+    { "item": "beyondthecosmos:silica", "count": 4 },
+    { "item": "beyondthecosmos:solar_panel", "count": 1 },
+    { "item": "beyondthecosmos:titanium_ingot", "count": 3 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_tracking_solar_panel",
+  "result": { "id": "beyondthecosmos:tracking_solar_panel", "count": 1 }
+}

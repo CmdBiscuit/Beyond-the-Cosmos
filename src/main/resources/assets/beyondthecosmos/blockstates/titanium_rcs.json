@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "beyondthecosmos:block/titanium_rcs" },
+    "facing=east": { "model": "beyondthecosmos:block/titanium_rcs", "y": 90 },
+    "facing=south": { "model": "beyondthecosmos:block/titanium_rcs", "y": 180 },
+    "facing=west": { "model": "beyondthecosmos:block/titanium_rcs", "y": 270 },
+    "facing=down": { "model": "beyondthecosmos:block/titanium_rcs", "x": 90 },
+    "facing=up": { "model": "beyondthecosmos:block/titanium_rcs", "x": 270 }
+  }
+}

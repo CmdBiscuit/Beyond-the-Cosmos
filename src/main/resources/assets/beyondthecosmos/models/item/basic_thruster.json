@@ -1,0 +1,7 @@
+{
+  "__comment": "In the inventory the engine points down, its bell under it, seen from the side and a little above, so its flare and bands show (the block model faces north; -90 + 10 tilts it to point down and leans it ten degrees toward the eye).",
+  "parent": "beyondthecosmos:block/basic_thruster",
+  "display": {
+    "gui": { "rotation": [-80, 0, 225], "translation": [0, 0, 0], "scale": [0.625, 0.625, 0.625] }
+  }
+}

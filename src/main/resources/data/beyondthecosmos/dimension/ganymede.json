@@ -1,0 +1,17 @@
+{
+  "type": "beyondthecosmos:ganymede",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:jupiter_moon",
+      "moon": "ganymede",
+      "biomes": {
+        "ganymede_fresh_ice": "beyondthecosmos:ganymede_fresh_ice",
+        "polar_frost": "beyondthecosmos:ganymede_polar_frost",
+        "dark_terrain": "beyondthecosmos:ganymede_dark_terrain",
+        "grooved_terrain": "beyondthecosmos:ganymede_grooved_terrain"
+      }
+    },
+    "settings": "beyondthecosmos:ganymede"
+  }
+}

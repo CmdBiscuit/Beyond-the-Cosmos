@@ -1,0 +1,13 @@
+{
+  "type": "beyondthecosmos:jupiter",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "beyondthecosmos:jupiter",
+      "features": false,
+      "lakes": false,
+      "layers": [{ "block": "minecraft:air", "height": 1 }],
+      "structure_overrides": ["beyondthecosmos:jupiter_clusters", "beyondthecosmos:cloud_stations"]
+    }
+  }
+}

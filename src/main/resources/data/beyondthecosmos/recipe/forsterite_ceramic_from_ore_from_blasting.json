@@ -1,0 +1,1 @@
+{ "type": "minecraft:blasting", "category": "misc", "ingredient": { "item": "beyondthecosmos:forsterite_ore" }, "result": { "id": "beyondthecosmos:forsterite_ceramic" }, "experience": 0.7, "cookingtime": 100 }

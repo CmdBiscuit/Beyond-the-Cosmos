@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "lamp=off": { "model": "beyondthecosmos:block/electrolyser_off" },
+    "lamp=run": { "model": "beyondthecosmos:block/electrolyser_run" },
+    "lamp=dry": { "model": "beyondthecosmos:block/electrolyser_dry" },
+    "lamp=idle": { "model": "beyondthecosmos:block/electrolyser_idle" }
+  }
+}

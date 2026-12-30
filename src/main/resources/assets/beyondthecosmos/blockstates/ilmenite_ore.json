@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      { "model": "beyondthecosmos:block/ilmenite_ore", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/ilmenite_ore", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/ilmenite_ore", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/ilmenite_ore", "weight": 1, "y": 270 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_2", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_2", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_2", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_2", "weight": 1, "y": 270 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_3", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_3", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_3", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_3", "weight": 1, "y": 270 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_4", "weight": 1, "y": 0 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_4", "weight": 1, "y": 90 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_4", "weight": 1, "y": 180 },
+      { "model": "beyondthecosmos:block/ilmenite_ore_4", "weight": 1, "y": 270 }
+    ]
+  }
+}

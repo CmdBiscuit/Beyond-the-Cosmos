@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "materials",
+  "ingredients": [
+    { "item": "beyondthecosmos:tholin", "count": 3 },
+    { "item": "minecraft:slime_ball", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:tholin_resin", "count": 2 }
+}

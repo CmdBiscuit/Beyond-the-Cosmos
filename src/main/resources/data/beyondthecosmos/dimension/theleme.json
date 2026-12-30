@@ -1,0 +1,18 @@
+{
+  "type": "beyondthecosmos:theleme",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:gargantua",
+      "planet": "theleme",
+      "biomes": {
+        "desert": "beyondthecosmos:theleme_desert",
+        "rust_flats": "beyondthecosmos:theleme_rust_flats",
+        "mesas": "beyondthecosmos:theleme_mesas",
+        "canyons": "beyondthecosmos:theleme_canyons",
+        "frozen_lake": "beyondthecosmos:theleme_frozen_lake"
+      }
+    },
+    "settings": "beyondthecosmos:theleme"
+  }
+}

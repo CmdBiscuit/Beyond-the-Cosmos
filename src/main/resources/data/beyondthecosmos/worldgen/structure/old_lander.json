@@ -1,0 +1,8 @@
+{
+  "type": "beyondthecosmos:lost_mission",
+  "biomes": "#beyondthecosmos:has_structure/old_lander",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "mission": "old_lander"
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "beyondthecosmos:block/main_chute_base_open",
+  "textures": { "mouth": "beyondthecosmos:block/parachute_torn" }
+}

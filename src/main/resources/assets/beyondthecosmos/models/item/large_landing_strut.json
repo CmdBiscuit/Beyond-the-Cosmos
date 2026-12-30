@@ -1,0 +1,60 @@
+{
+  "__comment": "Written by tools/LandingStrutArt.java: the large landing strut in the inventory, its leg a little out.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/landing_strut_side",
+    "side": "beyondthecosmos:block/landing_strut_side",
+    "pad": "beyondthecosmos:block/landing_strut_pad",
+    "leg": "beyondthecosmos:block/landing_strut_leg"
+  },
+  "display": {
+    "gui": { "rotation": [-80, 0, 225], "translation": [0, 1, 0], "scale": [0.46, 0.46, 0.46] }
+  },
+  "elements": [
+    {
+      "__comment": "The mount plate on the hull.",
+      "from": [0, 0, 13], "to": [16, 16, 16],
+      "faces": {
+        "up": { "uv": [0, 13, 16, 16], "texture": "#side" },
+        "down": { "uv": [0, 16, 16, 13], "texture": "#side" },
+        "east": { "uv": [0, 13, 16, 16], "rotation": 90, "texture": "#side" },
+        "west": { "uv": [0, 13, 16, 16], "rotation": 270, "texture": "#side" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pad" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pad", "cullface": "south" }
+      }
+    },
+    {
+      "__comment": "The housing the leg slides out of; its foot end round the bore.",
+      "from": [2, 2, 2], "to": [14, 14, 13],
+      "faces": {
+        "up": { "uv": [2, 2, 14, 13], "texture": "#side" },
+        "down": { "uv": [2, 13, 14, 2], "texture": "#side" },
+        "east": { "uv": [2, 2, 14, 13], "rotation": 90, "texture": "#side" },
+        "west": { "uv": [2, 2, 14, 13], "rotation": 270, "texture": "#side" },
+        "north": { "uv": [2, 2, 14, 14], "texture": "#pad" }
+      }
+    },
+    {
+      "__comment": "The leg, six pixels out.",
+      "from": [4, 4, -4], "to": [12, 12, 2],
+      "faces": {
+        "up": { "uv": [4, 0, 12, 6], "texture": "#leg" },
+        "down": { "uv": [4, 6, 12, 0], "texture": "#leg" },
+        "east": { "uv": [4, 0, 12, 6], "rotation": 90, "texture": "#leg" },
+        "west": { "uv": [4, 0, 12, 6], "rotation": 270, "texture": "#leg" }
+      }
+    },
+    {
+      "__comment": "The foot pad.",
+      "from": [0, 0, -6], "to": [16, 16, -4],
+      "faces": {
+        "up": { "uv": [0, 13, 16, 15], "texture": "#side" },
+        "down": { "uv": [0, 15, 16, 13], "texture": "#side" },
+        "east": { "uv": [0, 13, 16, 15], "rotation": 90, "texture": "#side" },
+        "west": { "uv": [0, 13, 16, 15], "rotation": 270, "texture": "#side" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#pad" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#pad" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "beyondthecosmos:io",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:jupiter_moon",
+      "moon": "io",
+      "biomes": {
+        "lava_lake": "beyondthecosmos:io_lava_lake",
+        "lava_flows": "beyondthecosmos:io_lava_flows",
+        "mountains": "beyondthecosmos:io_mountains",
+        "red_sulphur": "beyondthecosmos:io_red_sulphur",
+        "sulphur_frost": "beyondthecosmos:io_sulphur_frost",
+        "sulphur_plains": "beyondthecosmos:io_sulphur_plains"
+      }
+    },
+    "settings": "beyondthecosmos:io"
+  }
+}

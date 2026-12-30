@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "materials",
+  "ingredients": [
+    { "item": "beyondthecosmos:silica", "count": 8 },
+    { "item": "minecraft:water_bucket", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:aerogel", "count": 4 }
+}

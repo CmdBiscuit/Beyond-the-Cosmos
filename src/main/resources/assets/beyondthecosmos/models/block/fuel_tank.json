@@ -1,0 +1,1 @@
+{ "parent": "beyondthecosmos:block/rocket_tank_body", "render_type": "minecraft:cutout", "textures": { "side": "beyondthecosmos:block/fuel_tank_side", "top": "beyondthecosmos:block/fuel_tank_top" } }

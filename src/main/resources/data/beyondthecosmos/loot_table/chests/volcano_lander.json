@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:forsterite_ceramic", "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 6 } }] }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:blueprint_heat_liner" }] },
+    { "rolls": { "type": "minecraft:uniform", "min": 2, "max": 4 }, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:raw_forsterite", "weight": 10, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 6 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:forsterite_ceramic", "weight": 6, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 3 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:sulphur", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 6 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:heat_shield", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:oxygen_candle", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:titanium_ingot", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 3 } }] }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "minecraft:written_book", "functions": [
+    { "function": "minecraft:set_book_cover", "title": "Lander Tvashtar-1 log", "author": "Tvashtar-1 flight computer", "generation": 2 },
+    { "function": "minecraft:set_written_book_pages", "pages": [{ "translate": "log.beyondthecosmos.volcano_lander.1" }, { "translate": "log.beyondthecosmos.volcano_lander.2" }, { "translate": "log.beyondthecosmos.volcano_lander.3" }], "mode": "replace_all" }
+  ] }] }
+  ],
+  "random_sequence": "beyondthecosmos:chests/volcano_lander"
+}

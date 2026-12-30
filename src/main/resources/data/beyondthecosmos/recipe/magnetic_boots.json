@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "beyondthecosmos:magnetic_iron_ingot", "count": 4 },
+    { "item": "beyondthecosmos:space_suit_boots", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_magnetic_boots",
+  "result": { "id": "beyondthecosmos:magnetic_boots", "count": 1 }
+}

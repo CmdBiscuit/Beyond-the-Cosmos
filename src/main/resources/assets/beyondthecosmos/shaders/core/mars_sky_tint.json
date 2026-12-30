@@ -1,0 +1,14 @@
+{
+  "vertex": "beyondthecosmos:mars_sky_tint",
+  "fragment": "beyondthecosmos:mars_sky_tint",
+  "samplers": [
+    { "name": "Scene" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "TargetSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "Tint", "type": "float", "count": 3, "values": [ 1.22, 0.96, 0.68 ] },
+    { "name": "Strength", "type": "float", "count": 1, "values": [ 0.8 ] }
+  ]
+}

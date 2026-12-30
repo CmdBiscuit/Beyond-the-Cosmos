@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "venusian_basalt",
+  "model_identifier": "beyondthecosmos:venusian_basalt",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "venusian_basalt",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "34a46e45-c729-35e6-b04a-a452aad82cf0"
+    }
+  ],
+  "outliner": ["34a46e45-c729-35e6-b04a-a452aad82cf0"],
+  "textures": [
+    {
+      "name": "venusian_basalt.png",
+      "id": "0",
+      "uuid": "3b210819-d30f-3ca9-b4f8-3993960233fd",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAwElEQVR4XmWSwQoCMQxE93sEQUQv6m296t3//xGnvPJ22IVQ0mRmMildHrdLYn3er+cTeZJcjxXyRYK0xOf94ppEMvyllQD9vqtQTurEItXpiXACJVSkNSxhIKdM9cClFQlak9BGoYnW5NwBASeCEN3TpiUvTITgSbFXH4R+RO2xd8tznZbUI2fLRtMalpLRcw2m7SZI2whwTFLsOhMGAUsdIMhbAgvzlXS/Q1vX6rCEdbWpNKi9bb/VVwd9rJD/AfqSqmRW6FdfAAAAAElFTkSuQmCC"
+    }
+  ]
+}

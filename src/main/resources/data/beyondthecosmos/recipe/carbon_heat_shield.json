@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "landing",
+  "ingredients": [
+    { "item": "beyondthecosmos:carbon_fibre", "count": 5 },
+    { "item": "beyondthecosmos:graphite", "count": 3 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_carbon_heat_shield",
+  "result": { "id": "beyondthecosmos:carbon_heat_shield", "count": 6 }
+}

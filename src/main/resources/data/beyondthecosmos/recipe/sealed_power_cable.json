@@ -1,0 +1,9 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "power",
+  "ingredients": [
+    { "item": "minecraft:iron_ingot", "count": 4 },
+    { "item": "beyondthecosmos:power_cable", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:sealed_power_cable", "count": 2 }
+}

@@ -1,0 +1,15 @@
+{
+  "dimension": "beyondthecosmos:theleme",
+  "priority": 100,
+  "base_gravity": [0.0, -9.9, 0.0],
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {"altitude": -64.0, "value": 1.1, "slope": 0.0},
+    {"altitude": 70.0, "value": 0.8, "slope": -0.0044},
+    {"altitude": 250.0, "value": 0.294, "slope": -0.00163},
+    {"altitude": 450.0, "value": 0.0969, "slope": -0.00054},
+    {"altitude": 700.0, "value": 0.0242, "slope": -0.000134},
+    {"altitude": 1024.0, "value": 0.0, "slope": 0.0}
+  ],
+  "universal_drag": 0.09
+}

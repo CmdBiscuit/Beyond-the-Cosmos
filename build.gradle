@@ -1,0 +1,199 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+base.archivesName = 'beyond-the-cosmos'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    exclude '**/*.bbmodel', '**/.cache/**'
+}
+
+if (providers.gradleProperty('cosmosSmoke').isPresent()) {
+    sourceSets.main.java.srcDir 'src/smoke/java'
+    sourceSets.main.resources.srcDir 'src/smoke/resources'
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies { compileOnly 'maven.modrinth:sable:fg9dTRz9' }
+def sableJar = configurations.detachedConfiguration(dependencies.create('maven.modrinth:sable:fg9dTRz9')).setTransitive(false)
+def sableCompanion = tasks.register('sableCompanionJar', Copy) {
+    from({ zipTree(sableJar.singleFile) }) {
+        include 'META-INF/jarjar/sable-companion-common-*.jar', 'META-INF/jarjar/veil-neoforge-*.jar'
+        eachFile { path = name }
+    }
+    includeEmptyDirs = false
+    into layout.buildDirectory.dir('sable-companion')
+}
+dependencies { compileOnly fileTree(dir: layout.buildDirectory.dir('sable-companion'), include: '*.jar').builtBy(sableCompanion) }
+dependencies { compileOnly 'maven.modrinth:dimensional-sable:1.1.0' }
+def flag = { String name -> providers.gradleProperty(name).map { it != 'false' }.getOrElse(false) }
+def withCreate = !flag('noCreate')
+def withAeronautics = withCreate && !flag('noAeronautics')
+dependencies {
+    if (withCreate) runtimeOnly 'maven.modrinth:create:UjX6dr61'
+    runtimeOnly 'maven.modrinth:sable:fg9dTRz9'
+    if (withAeronautics) runtimeOnly 'maven.modrinth:create-aeronautics:44pLdPGg'
+    runtimeOnly 'maven.modrinth:dimensional-sable:1.1.0'
+}
+if (providers.gradleProperty('cosmosSmoke').isPresent()) sourceSets.main.java.srcDir 'src/aeronautics/java'
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all',
+                    '--output', file('src/generated/resources').absolutePath,
+                    '--existing', file('src/main/resources').absolutePath
+        }
+        serverSmoke {
+            server()
+            programArgument '--nogui'
+            systemProperty 'beyondthecosmos.serverSmoke', 'true'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file('run-gametest-aero')
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            systemProperty 'beyondthecosmos.spaceClockShift', providers.gradleProperty('spaceClockShift').getOrElse('0')
+            systemProperty 'beyondthecosmos.gametest.batches', providers.gradleProperty('gameTestBatches').getOrElse('')
+        }
+        smokeClient {
+            client()
+            gameDirectory = file(providers.gradleProperty('smokeGameDir').getOrElse('run-smoke'))
+            systemProperty 'beyondthecosmos.smoke', 'true'
+            systemProperty 'beyondthecosmos.stallwatch', 'true'
+            systemProperty 'beyondthecosmos.smoke.only', providers.gradleProperty('smokeOnly').getOrElse('')
+            systemProperty 'beyondthecosmos.smoke.shelved', providers.gradleProperty('smokeShelved').getOrElse('false')
+            systemProperty 'beyondthecosmos.fpsprobe', providers.gradleProperty('fpsProbe').getOrElse('false')
+            systemProperty 'beyondthecosmos.spaceShift', providers.gradleProperty('spaceShift').getOrElse('')
+            systemProperty 'beyondthecosmos.smoke.warp', providers.gradleProperty('smokeWarp').getOrElse('1')
+            systemProperty 'beyondthecosmos.railsAlways', providers.gradleProperty('smokeRails').getOrElse('false')
+            systemProperty 'beyondthecosmos.smoke.gameTime', providers.gradleProperty('smokeGameTime').getOrElse('0')
+            systemProperty 'beyondthecosmos.spacelight.lateMap', providers.gradleProperty('lateSunMap').getOrElse('false')
+            systemProperty 'beyondthecosmos.spaceClockShift', providers.gradleProperty('spaceClockShift').getOrElse('0')
+            programArguments.addAll '--width', providers.gradleProperty('smokeWidth').getOrElse('1600'),
+                    '--height', providers.gradleProperty('smokeHeight').getOrElse('900')
+        }
+        aeronauticsClient {
+            client()
+            gameDirectory = file('run-aeronautics')
+        }
+        profileClient {
+            client()
+            gameDirectory = file('run-profile')
+            systemProperty 'beyondthecosmos.stallwatch', 'true'
+            systemProperty 'beyondthecosmos.autopilot', 'true'
+            logLevel = org.slf4j.event.Level.DEBUG
+            programArguments.addAll '--width', '1600', '--height', '900', '--quickPlaySingleplayer', 'Profile'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" { sourceSet sourceSets.main }
+    }
+}
+
+neoForge.runs.configureEach { run ->
+    def runTask = "run${run.name.substring(0, 1).toUpperCase()}${run.name.substring(1)}".toString()
+    tasks.matching { it.name == runTask }.configureEach { task ->
+        def options = run.gameDirectory.file('options.txt')
+        def type = run.type
+        task.doFirst {
+            if (type.get() != 'client') return
+            def file = options.get().asFile
+            if (!file.exists()) {
+                file.parentFile.mkdirs()
+                file.text = 'version:3955\nonboardAccessibility:false\nnarrator:0\n'
+            } else if (file.text.contains('onboardAccessibility:true')) {
+                file.text = file.text.replace('onboardAccessibility:true', 'onboardAccessibility:false')
+            }
+        }
+    }
+}
+
+def gameTestWorld = file('run-gametest-aero/world')
+tasks.matching { it.name == 'runGameTestServer' }.configureEach { task ->
+    task.doFirst { gameTestWorld.deleteDir() }
+}
+
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def propertiesToExpand = [
+            mod_id: mod_id,
+            mod_name: mod_name,
+            mod_version: mod_version,
+            mod_license: mod_license,
+            minecraft_version_range: minecraft_version_range,
+            neo_version_range: neo_version_range,
+            loader_version_range: loader_version_range
+    ]
+    inputs.properties propertiesToExpand
+    expand propertiesToExpand
+    from 'src/main/templates'
+    into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+def shaderPackZips = (file('shaderpacks').listFiles({ it.isDirectory() } as FileFilter) ?: []).collect { pack ->
+    tasks.register("shaderPack${pack.name.replaceAll('[^A-Za-z0-9]', '')}", Zip) {
+        group = 'build'
+        description = "Zips the ${pack.name} shader pack into build/libs"
+        from pack
+        archiveFileName = "${pack.name}.zip"
+        destinationDirectory = layout.buildDirectory.dir('libs')
+    }
+}
+def shaderPackEditions = tasks.register('shaderPackEditions') {
+    group = 'build'
+    description = 'Zips the shader packs in shaderpacks/ (the Beyond the Cosmos pack) into build/libs'
+    dependsOn shaderPackZips
+}
+tasks.named('assemble') { dependsOn shaderPackEditions }
+
+tasks.named('jar') {
+    exclude 'com/beyondthecosmos/smoke/**'
+    exclude 'data/beyondthecosmos/structure/empty.nbt'
+    exclude 'data/minecraft/worldgen/world_preset/flat.json'
+}
+tasks.named('sourcesJar') { exclude 'com/beyondthecosmos/smoke/**' }
+
+idea.module {
+    downloadSources = true
+    downloadJavadoc = true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "beyondthecosmos:mercury",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:mercury",
+      "cratered_terrain": "beyondthecosmos:mercury_cratered_terrain",
+      "smooth_plains": "beyondthecosmos:mercury_smooth_plains",
+      "massifs": "beyondthecosmos:mercury_massifs",
+      "chaotic_terrain": "beyondthecosmos:mercury_chaotic_terrain",
+      "bright_rays": "beyondthecosmos:mercury_bright_rays",
+      "hollows": "beyondthecosmos:mercury_hollows",
+      "polar_ice": "beyondthecosmos:mercury_polar_ice"
+    },
+    "settings": "beyondthecosmos:mercury"
+  }
+}

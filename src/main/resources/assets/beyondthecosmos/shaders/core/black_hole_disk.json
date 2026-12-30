@@ -1,0 +1,11 @@
+{
+    "vertex": "beyondthecosmos:black_hole",
+    "fragment": "beyondthecosmos:black_hole_disk",
+    "samplers": [],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] },
+        { "name": "BakeSize", "type": "float", "count": 2, "values": [2048, 1024] },
+        { "name": "DiskU", "type": "float", "count": 2, "values": [-0.1053605, 1.3862944] }
+    ]
+}

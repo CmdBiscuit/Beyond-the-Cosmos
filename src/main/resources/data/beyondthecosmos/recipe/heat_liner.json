@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "beyondthecosmos:forsterite_ceramic", "count": 5 },
+    { "item": "minecraft:white_wool", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_heat_liner",
+  "result": { "id": "beyondthecosmos:heat_liner", "count": 1 }
+}

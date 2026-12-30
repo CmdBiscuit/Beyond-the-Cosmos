@@ -1,0 +1,4 @@
+{
+  "parent": "beyondthecosmos:block/main_chute_base_closed",
+  "textures": { "cover": "beyondthecosmos:block/main_chute_cover" }
+}

@@ -1,0 +1,1 @@
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "beyondthecosmos:item/propellant_canister", "layer1": "beyondthecosmos:item/propellant_canister_band" } }

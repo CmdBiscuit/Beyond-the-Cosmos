@@ -1,0 +1,103 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/workbench_top",
+    "bottom": "beyondthecosmos:block/workbench_bottom",
+    "edge": "beyondthecosmos:block/workbench_edge",
+    "leg": "beyondthecosmos:block/workbench_leg",
+    "rack_vise": "beyondthecosmos:block/workbench_rack_vise",
+    "shelf": "beyondthecosmos:block/workbench_shelf",
+    "top": "beyondthecosmos:block/workbench_top",
+    "vise": "beyondthecosmos:block/workbench_vise"
+  },
+  "elements": [
+    {"name": "top", "from": [0, 12, 0], "to": [16, 16, 16], "faces": {
+      "down": {"uv": [16, 0, 0, 16], "texture": "#bottom"},
+      "up": {"uv": [16, 0, 0, 16], "texture": "#top"},
+      "north": {"uv": [0, 0, 16, 4], "texture": "#edge"},
+      "south": {"uv": [16, 0, 0, 4], "texture": "#edge"},
+      "east": {"uv": [0, 4, 16, 8], "texture": "#edge"}
+    }},
+    {"name": "leg", "from": [12, 0, 1], "to": [15, 12, 4], "faces": {
+      "down": {"uv": [0, 13, 3, 16], "texture": "#leg"},
+      "north": {"uv": [0, 4, 3, 16], "texture": "#leg"},
+      "south": {"uv": [0, 4, 3, 16], "texture": "#leg"},
+      "west": {"uv": [0, 4, 3, 16], "texture": "#leg"},
+      "east": {"uv": [0, 4, 3, 16], "texture": "#leg"}
+    }},
+    {"name": "leg", "from": [12, 0, 12], "to": [15, 12, 15], "faces": {
+      "down": {"uv": [0, 13, 3, 16], "texture": "#leg"},
+      "north": {"uv": [0, 4, 3, 16], "texture": "#leg"},
+      "south": {"uv": [0, 4, 3, 16], "texture": "#leg"},
+      "west": {"uv": [0, 4, 3, 16], "texture": "#leg"},
+      "east": {"uv": [0, 4, 3, 16], "texture": "#leg"}
+    }},
+    {"name": "shelf", "from": [0, 3, 2], "to": [15, 4, 14], "faces": {
+      "down": {"uv": [0, 2, 15, 14], "texture": "#bottom"},
+      "up": {"uv": [0, 2, 15, 14], "texture": "#shelf"},
+      "north": {"uv": [0, 8, 15, 9], "texture": "#edge"},
+      "south": {"uv": [0, 8, 15, 9], "texture": "#edge"},
+      "east": {"uv": [0, 8, 12, 9], "texture": "#edge"}
+    }},
+    {"name": "rack", "from": [0, 16, 14], "to": [16, 24, 15], "faces": {
+      "up": {"uv": [0, 8, 16, 9], "texture": "#rack_vise"},
+      "north": {"uv": [0, 0, 16, 8], "texture": "#rack_vise"},
+      "south": {"uv": [0, 8, 16, 15], "texture": "#rack_vise"}
+    }},
+    {"name": "rack_rail", "from": [0, 24, 13], "to": [16, 25, 16], "faces": {
+      "down": {"uv": [0, 3, 16, 4], "texture": "#edge"},
+      "up": {"uv": [0, 10, 16, 13], "texture": "#edge"},
+      "north": {"uv": [0, 0, 16, 1], "texture": "#edge"},
+      "south": {"uv": [0, 0, 16, 1], "texture": "#edge"},
+      "east": {"uv": [0, 0, 3, 1], "texture": "#edge"}
+    }},
+    {"name": "rack_post", "from": [15, 16, 13], "to": [16, 24, 16], "faces": {
+      "north": {"uv": [0, 4, 1, 12], "texture": "#leg"},
+      "south": {"uv": [0, 4, 1, 12], "texture": "#leg"},
+      "west": {"uv": [0, 4, 3, 12], "texture": "#leg"},
+      "east": {"uv": [0, 4, 3, 12], "texture": "#leg"}
+    }},
+    {"name": "vise_base", "from": [8, 16, 1], "to": [14, 17, 7], "faces": {
+      "up": {"uv": [2, 10, 8, 16], "texture": "#edge"},
+      "north": {"uv": [2, 11, 8, 12], "texture": "#edge"},
+      "south": {"uv": [2, 11, 8, 12], "texture": "#edge"},
+      "west": {"uv": [1, 11, 7, 12], "texture": "#edge"},
+      "east": {"uv": [1, 11, 7, 12], "texture": "#edge"}
+    }},
+    {"name": "vise_slide", "from": [9, 17, 1.5], "to": [13, 19, 7], "faces": {
+      "up": {"uv": [2, 7, 6, 12], "texture": "#vise"},
+      "north": {"uv": [6, 9, 10, 11], "texture": "#vise"},
+      "west": {"uv": [1, 7, 6.5, 9], "texture": "#vise"},
+      "east": {"uv": [1, 7, 6.5, 9], "texture": "#vise"}
+    }},
+    {"name": "vise_fixed_jaw", "from": [8, 19, 5], "to": [14, 22, 7], "faces": {
+      "up": {"uv": [5, 6, 11, 8], "texture": "#vise"},
+      "north": {"uv": [5, 0, 11, 3], "texture": "#vise"},
+      "south": {"uv": [5, 7, 11, 10], "texture": "#vise"},
+      "west": {"uv": [0, 7, 2, 10], "texture": "#vise"},
+      "east": {"uv": [0, 7, 2, 10], "texture": "#vise"}
+    }},
+    {"name": "vise_moving_jaw", "from": [8, 19, 1.5], "to": [14, 22, 3.5], "faces": {
+      "down": {"uv": [5, 10, 11, 12], "texture": "#vise"},
+      "up": {"uv": [5, 6, 11, 8], "texture": "#vise"},
+      "north": {"uv": [5, 7, 11, 10], "texture": "#vise"},
+      "south": {"uv": [5, 0, 11, 3], "texture": "#vise"},
+      "west": {"uv": [0, 7, 2, 10], "texture": "#vise"},
+      "east": {"uv": [0, 7, 2, 10], "texture": "#vise"}
+    }},
+    {"name": "vise_screw", "from": [10.5, 20, -1], "to": [11.5, 21, 1.5], "faces": {
+      "down": {"uv": [0, 13, 2.5, 14], "texture": "#vise"},
+      "up": {"uv": [0, 12, 2.5, 13], "texture": "#vise"},
+      "west": {"uv": [0, 12, 2.5, 13], "texture": "#vise"},
+      "east": {"uv": [0, 12, 2.5, 13], "texture": "#vise"}
+    }},
+    {"name": "vise_bar", "from": [8, 20, -2], "to": [14, 21, -1], "faces": {
+      "down": {"uv": [1, 15, 7, 16], "texture": "#vise"},
+      "up": {"uv": [1, 14, 7, 15], "texture": "#vise"},
+      "north": {"uv": [1, 14, 7, 15], "texture": "#vise"},
+      "south": {"uv": [1, 15, 7, 16], "texture": "#vise"},
+      "west": {"uv": [0, 14, 1, 15], "texture": "#vise"},
+      "east": {"uv": [15, 14, 16, 15], "texture": "#vise"}
+    }}
+  ]
+}

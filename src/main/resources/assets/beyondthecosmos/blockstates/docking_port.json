@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,docked=false": { "model": "beyondthecosmos:block/docking_port" },
+    "facing=north,docked=true": { "model": "beyondthecosmos:block/docking_port_docked" },
+    "facing=east,docked=false": { "model": "beyondthecosmos:block/docking_port", "y": 90 },
+    "facing=east,docked=true": { "model": "beyondthecosmos:block/docking_port_docked", "y": 90 },
+    "facing=south,docked=false": { "model": "beyondthecosmos:block/docking_port", "y": 180 },
+    "facing=south,docked=true": { "model": "beyondthecosmos:block/docking_port_docked", "y": 180 },
+    "facing=west,docked=false": { "model": "beyondthecosmos:block/docking_port", "y": 270 },
+    "facing=west,docked=true": { "model": "beyondthecosmos:block/docking_port_docked", "y": 270 },
+    "facing=down,docked=false": { "model": "beyondthecosmos:block/docking_port", "x": 90 },
+    "facing=down,docked=true": { "model": "beyondthecosmos:block/docking_port_docked", "x": 90 },
+    "facing=up,docked=false": { "model": "beyondthecosmos:block/docking_port", "x": 270 },
+    "facing=up,docked=true": { "model": "beyondthecosmos:block/docking_port_docked", "x": 270 }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "suit",
+  "ingredients": [
+    { "item": "beyondthecosmos:magnesium_ingot", "count": 4 },
+    { "item": "minecraft:glass_bottle", "count": 1 },
+    { "item": "minecraft:redstone", "count": 1 }
+  ],
+  "blueprint": "beyondthecosmos:blueprint_electrolysis_kit",
+  "result": { "id": "beyondthecosmos:electrolysis_kit", "count": 1 }
+}

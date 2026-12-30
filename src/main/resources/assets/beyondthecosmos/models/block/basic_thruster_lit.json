@@ -1,0 +1,189 @@
+{
+  "__comment": "Written by tools/ThrusterModelMaker.java: the thruster firing, its bell and inside glowing.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/basic_thruster_plate",
+    "body": "beyondthecosmos:block/basic_thruster_body_lit",
+    "inner": "beyondthecosmos:block/basic_thruster_inner_lit",
+    "throat": "beyondthecosmos:block/basic_thruster_throat_lit",
+    "plate": "beyondthecosmos:block/basic_thruster_plate",
+    "back": "beyondthecosmos:block/basic_thruster_back",
+    "pump": "beyondthecosmos:block/basic_thruster_pump"
+  },
+  "elements": [
+    {
+      "__comment": "The mount, against the craft.",
+      "from": [1, 1, 14], "to": [15, 15, 16],
+      "faces": {
+        "north": { "uv": [1, 1, 15, 15], "texture": "#plate" },
+        "south": { "uv": [1, 1, 15, 15], "texture": "#back", "cullface": "south" },
+        "east": { "uv": [1, 14, 15, 16], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [1, 14, 15, 16], "rotation": 270, "texture": "#body" },
+        "up": { "uv": [1, 14, 15, 16], "texture": "#body" },
+        "down": { "uv": [1, 16, 15, 14], "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "The combustion chamber.",
+      "from": [4, 4, 8], "to": [12, 12, 14],
+      "faces": {
+        "north": { "uv": [7, 8, 8, 9], "texture": "#body" },
+        "east": { "uv": [4, 8, 12, 14], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [4, 8, 12, 14], "rotation": 270, "texture": "#body" },
+        "up": { "uv": [4, 8, 12, 14], "texture": "#body" },
+        "down": { "uv": [4, 14, 12, 8], "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "The turbopump, on the chamber's side: graphite with a red band.",
+      "from": [11, 9, 9], "to": [14, 13, 13],
+      "faces": {
+        "east": { "uv": [3, 0, 7, 4], "rotation": 90, "texture": "#pump" },
+        "up": { "uv": [11, 0, 14, 4], "texture": "#pump" },
+        "down": { "uv": [11, 4, 14, 0], "texture": "#pump" },
+        "north": { "uv": [0, 8, 3, 12], "texture": "#pump" },
+        "south": { "uv": [0, 8, 3, 12], "texture": "#pump" }
+      }
+    },
+    {
+      "__comment": "Its pipe back into the mount.",
+      "from": [12, 10, 13], "to": [14, 12, 14],
+      "faces": {
+        "east": { "uv": [0, 12, 1, 13], "texture": "#pump" },
+        "up": { "uv": [0, 12, 1, 13], "texture": "#pump" },
+        "down": { "uv": [0, 12, 1, 13], "texture": "#pump" }
+      }
+    },
+    {
+      "__comment": "Its pipe down to the bell's cooling.",
+      "from": [12, 11, 6], "to": [13, 12, 9],
+      "faces": {
+        "east": { "uv": [0, 12, 1, 13], "texture": "#pump" },
+        "west": { "uv": [0, 12, 1, 13], "texture": "#pump" },
+        "up": { "uv": [0, 12, 1, 13], "texture": "#pump" },
+        "down": { "uv": [0, 12, 1, 13], "texture": "#pump" }
+      }
+    },
+    {
+      "__comment": "The throat.",
+      "from": [5, 5, 7], "to": [11, 11, 8],
+      "faces": {
+        "east": { "uv": [5, 7, 11, 8], "rotation": 90, "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "west": { "uv": [5, 7, 11, 8], "rotation": 270, "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "up": { "uv": [5, 7, 11, 8], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "down": { "uv": [5, 8, 11, 7], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    },
+    {
+      "__comment": "The bell's first step.",
+      "from": [4, 4, 6], "to": [12, 12, 7],
+      "faces": {
+        "south": { "uv": [7, 6, 8, 7], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "east": { "uv": [4, 6, 12, 7], "rotation": 90, "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "west": { "uv": [4, 6, 12, 7], "rotation": 270, "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "up": { "uv": [4, 6, 12, 7], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "down": { "uv": [4, 7, 12, 6], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    },
+    {
+      "__comment": "The bell's second step; its north face is the floor inside, round the throat's opening.",
+      "from": [3, 3, 4], "to": [13, 13, 6],
+      "faces": {
+        "south": { "uv": [7, 5, 8, 6], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "north": { "uv": [3, 3, 13, 13], "texture": "#throat", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "east": { "uv": [3, 4, 13, 6], "rotation": 90, "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "west": { "uv": [3, 4, 13, 6], "rotation": 270, "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "up": { "uv": [3, 4, 13, 6], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "down": { "uv": [3, 6, 13, 4], "texture": "#body", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its west wall.",
+      "from": [2, 2, 2], "to": [3, 14, 4],
+      "faces": {
+        "west": { "uv": [2, 2, 14, 4], "rotation": 270, "texture": "#body" },
+        "east": { "uv": [2, 2, 14, 4], "rotation": 90, "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "up": { "uv": [2, 2, 3, 4], "texture": "#body" },
+        "down": { "uv": [2, 4, 3, 2], "texture": "#body" },
+        "south": { "uv": [7, 3, 8, 4], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its east wall.",
+      "from": [13, 2, 2], "to": [14, 14, 4],
+      "faces": {
+        "east": { "uv": [2, 2, 14, 4], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [2, 2, 14, 4], "rotation": 270, "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "up": { "uv": [13, 2, 14, 4], "texture": "#body" },
+        "down": { "uv": [13, 4, 14, 2], "texture": "#body" },
+        "south": { "uv": [7, 3, 8, 4], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its bottom wall.",
+      "from": [3, 2, 2], "to": [13, 3, 4],
+      "faces": {
+        "down": { "uv": [3, 4, 13, 2], "texture": "#body" },
+        "up": { "uv": [3, 2, 13, 4], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "south": { "uv": [7, 3, 8, 4], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its top wall.",
+      "from": [3, 13, 2], "to": [13, 14, 4],
+      "faces": {
+        "up": { "uv": [3, 2, 13, 4], "texture": "#body" },
+        "down": { "uv": [3, 4, 13, 2], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "south": { "uv": [7, 3, 8, 4], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its west wall.",
+      "from": [1, 1, 0], "to": [2, 15, 2],
+      "faces": {
+        "west": { "uv": [1, 0, 15, 2], "rotation": 270, "texture": "#body" },
+        "east": { "uv": [1, 0, 15, 2], "rotation": 90, "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "up": { "uv": [1, 0, 2, 2], "texture": "#body" },
+        "down": { "uv": [1, 2, 2, 0], "texture": "#body" },
+        "south": { "uv": [7, 1, 8, 2], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner", "cullface": "north" }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its east wall.",
+      "from": [14, 1, 0], "to": [15, 15, 2],
+      "faces": {
+        "east": { "uv": [1, 0, 15, 2], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [1, 0, 15, 2], "rotation": 270, "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "up": { "uv": [14, 0, 15, 2], "texture": "#body" },
+        "down": { "uv": [14, 2, 15, 0], "texture": "#body" },
+        "south": { "uv": [7, 1, 8, 2], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner", "cullface": "north" }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its bottom wall.",
+      "from": [2, 1, 0], "to": [14, 2, 2],
+      "faces": {
+        "down": { "uv": [2, 2, 14, 0], "texture": "#body" },
+        "up": { "uv": [2, 0, 14, 2], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "south": { "uv": [7, 1, 8, 2], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner", "cullface": "north" }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its top wall.",
+      "from": [2, 14, 0], "to": [14, 15, 2],
+      "faces": {
+        "up": { "uv": [2, 0, 14, 2], "texture": "#body" },
+        "down": { "uv": [2, 2, 14, 0], "texture": "#inner", "neoforge_data": { "block_light": 15, "sky_light": 15, "ambient_occlusion": false } },
+        "south": { "uv": [7, 1, 8, 2], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner", "cullface": "north" }
+      }
+    }
+  ]
+}

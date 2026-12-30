@@ -1,0 +1,1 @@
+{ "type": "minecraft:blasting", "category": "misc", "ingredient": { "item": "beyondthecosmos:epsomite" }, "result": { "id": "beyondthecosmos:magnesium_ingot" }, "experience": 0.5, "cookingtime": 100 }

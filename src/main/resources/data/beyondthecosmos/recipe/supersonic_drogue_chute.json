@@ -1,0 +1,10 @@
+{
+  "type": "beyondthecosmos:workbench",
+  "tab": "landing",
+  "ingredients": [
+    { "item": "beyondthecosmos:carbon_fibre", "count": 3 },
+    { "item": "beyondthecosmos:drogue_chute", "count": 1 },
+    { "item": "beyondthecosmos:titanium_ingot", "count": 1 }
+  ],
+  "result": { "id": "beyondthecosmos:supersonic_drogue_chute", "count": 1 }
+}

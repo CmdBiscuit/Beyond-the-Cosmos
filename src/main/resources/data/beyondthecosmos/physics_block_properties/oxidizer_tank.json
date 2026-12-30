@@ -1,0 +1,14 @@
+{
+  "selector": "beyondthecosmos:oxidizer_tank",
+  "properties": { "sable:mass": 0.25 },
+  "overrides": {
+    "fill=1": { "sable:mass": 0.6875 },
+    "fill=2": { "sable:mass": 1.125 },
+    "fill=3": { "sable:mass": 1.5625 },
+    "fill=4": { "sable:mass": 2 },
+    "fill=5": { "sable:mass": 2.4375 },
+    "fill=6": { "sable:mass": 2.875 },
+    "fill=7": { "sable:mass": 3.3125 },
+    "fill=8": { "sable:mass": 3.75 }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "meta": { "format_version": "4.10", "model_format": "java_block", "box_uv": false },
+  "name": "mercurian_rock",
+  "model_identifier": "beyondthecosmos:mercurian_rock",
+  "visible_box": [1, 1, 0],
+  "resolution": { "width": 16, "height": 16 },
+  "elements": [
+    {
+      "name": "mercurian_rock",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "autouv": 0,
+      "color": 0,
+      "origin": [8, 8, 8],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "east": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "down": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "west": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "south": { "uv": [0, 0, 16, 16], "texture": 0 },
+        "north": { "uv": [0, 0, 16, 16], "texture": 0 }
+      },
+      "uuid": "4930426d-d198-309d-8a0d-3a9e9b658fb7"
+    }
+  ],
+  "outliner": ["4930426d-d198-309d-8a0d-3a9e9b658fb7"],
+  "textures": [
+    {
+      "name": "mercurian_rock.png",
+      "id": "0",
+      "uuid": "28379d14-5a16-3f61-b339-ba9fdcfc9487",
+      "namespace": "beyondthecosmos",
+      "folder": "block",
+      "particle": true,
+      "width": 16,
+      "height": 16,
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAyklEQVR4XmWSMQrDQAwE/SaTLlcadybgKkWK/P8VWTGXiXBACJ20q907e9m3LTHuI/l8HMnv15MmBU0AiaWj1/VGbZFsPQk5JIJOMGYxODIAilJIF3Y3libhuqmgxcxSZ71bOxpYcingnsLa3D2Xgm/Su6ox4khnvhJ2GROSL8ciwCFrncV0ILBxWuKgFAFaTpA/S8h1gg9A0yvVs148kFVWHGPzDv865/fTXm5fvwYzNqmzt59PzuDXYKxoN0ktuhTY6tjFXUFA4gPpdMkQVXokPgAAAABJRU5ErkJggg=="
+    }
+  ]
+}

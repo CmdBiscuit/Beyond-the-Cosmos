@@ -1,0 +1,7 @@
+{
+  "__comment": "In the inventory, packed, its cover toward the eye a little from above and to the side (the block model stands out north).",
+  "parent": "beyondthecosmos:block/drogue_chute_packed",
+  "display": {
+    "gui": { "rotation": [20, 200, 0], "translation": [0, 0, 0], "scale": [0.9, 0.9, 0.9] }
+  }
+}

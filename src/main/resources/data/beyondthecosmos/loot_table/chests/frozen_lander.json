@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    { "rolls": 2, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:frozen_oxygen", "conditions": [{ "condition": "minecraft:location_check", "predicate": { "dimension": "beyondthecosmos:rhea" } }], "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 7 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:silica", "conditions": [{ "condition": "minecraft:location_check", "predicate": { "dimension": "beyondthecosmos:dione" } }], "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 7 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:tholin", "conditions": [{ "condition": "minecraft:location_check", "predicate": { "dimension": "beyondthecosmos:iapetus" } }], "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 7 } }] }] },
+    { "rolls": { "type": "minecraft:uniform", "min": 2, "max": 4 }, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:titanium_ingot", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 4 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:oxygen_tank", "weight": 5 }, { "type": "minecraft:item", "name": "beyondthecosmos:oxygen_candle", "weight": 5, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 3 } }] }, { "type": "minecraft:item", "name": "minecraft:packed_ice", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 6 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:propellant_tank", "weight": 3 }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "minecraft:written_book", "functions": [
+    { "function": "minecraft:set_book_cover", "title": "Survey lander Frost-2 log", "author": "Frost-2 science computer", "generation": 2 },
+    { "function": "minecraft:set_written_book_pages", "pages": [{ "translate": "log.beyondthecosmos.frozen_lander.1" }, { "translate": "log.beyondthecosmos.frozen_lander.2" }, { "translate": "log.beyondthecosmos.frozen_lander.3" }], "mode": "replace_all" }
+  ] }] }
+  ],
+  "random_sequence": "beyondthecosmos:chests/frozen_lander"
+}

@@ -1,0 +1,27 @@
+{
+  "textures": {
+    "particle": "beyondthecosmos:block/tracking_solar_panel_mount",
+    "mount": "beyondthecosmos:block/tracking_solar_panel_mount",
+    "cells": "beyondthecosmos:block/tracking_solar_panel_cells",
+    "back": "beyondthecosmos:block/tracking_solar_panel_back",
+    "wing": "beyondthecosmos:block/tracking_solar_panel_wing"
+  },
+  "elements": [
+    {"from": [-2.5, 12, 2.5], "to": [13.5, 13, 13.5],
+      "faces": {
+        "up": {"uv": [0, 0, 16, 11], "texture": "#cells"},
+        "down": {"uv": [0, 0, 16, 11], "texture": "#back"},
+        "north": {"uv": [0, 0, 16, 1], "texture": "#back"},
+        "south": {"uv": [0, 0, 16, 1], "texture": "#back"},
+        "west": {"uv": [0, 0, 11, 1], "texture": "#back"}
+      }},
+    {"from": [13.5, 12, 2.5], "to": [18.5, 13, 13.5],
+      "faces": {
+        "up": {"uv": [0, 0, 5, 11], "texture": "#wing"},
+        "down": {"uv": [8, 0, 13, 11], "texture": "#wing"},
+        "north": {"uv": [8, 0, 13, 1], "texture": "#wing"},
+        "south": {"uv": [8, 0, 13, 1], "texture": "#wing"},
+        "east": {"uv": [0, 0, 11, 1], "texture": "#back"}
+      }}
+  ]
+}

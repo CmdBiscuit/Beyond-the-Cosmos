@@ -1,0 +1,15 @@
+{
+  "dimension": "beyondthecosmos:pantagruel",
+  "priority": 100,
+  "base_gravity": [0.0, -14.3, 0.0],
+  "base_pressure": 1.0,
+  "pressure_function": [
+    {"altitude": -64.0, "value": 1.75, "slope": 0.0},
+    {"altitude": 63.0, "value": 1.3, "slope": -0.0059},
+    {"altitude": 250.0, "value": 0.556, "slope": -0.00253},
+    {"altitude": 500.0, "value": 0.178, "slope": -0.00081},
+    {"altitude": 750.0, "value": 0.0572, "slope": -0.00026},
+    {"altitude": 1024.0, "value": 0.0, "slope": 0.0}
+  ],
+  "universal_drag": 0.09
+}

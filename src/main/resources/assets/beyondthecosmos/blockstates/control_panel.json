@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "beyondthecosmos:block/control_panel" },
+    "facing=east": { "model": "beyondthecosmos:block/control_panel", "y": 90 },
+    "facing=south": { "model": "beyondthecosmos:block/control_panel", "y": 180 },
+    "facing=west": { "model": "beyondthecosmos:block/control_panel", "y": 270 }
+  }
+}

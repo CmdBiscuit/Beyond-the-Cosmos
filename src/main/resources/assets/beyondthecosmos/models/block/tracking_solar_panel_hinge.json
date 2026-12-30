@@ -1,0 +1,19 @@
+{
+  "textures": {
+    "particle": "beyondthecosmos:block/tracking_solar_panel_mount",
+    "mount": "beyondthecosmos:block/tracking_solar_panel_mount",
+    "cells": "beyondthecosmos:block/tracking_solar_panel_cells",
+    "back": "beyondthecosmos:block/tracking_solar_panel_back",
+    "wing": "beyondthecosmos:block/tracking_solar_panel_wing"
+  },
+  "elements": [
+    {"from": [7, 9, 7], "to": [9, 11, 9],
+      "faces": {
+        "up": {"uv": [6, 4, 10, 8], "texture": "#mount"},
+        "north": {"uv": [6, 4, 10, 8], "texture": "#mount"},
+        "south": {"uv": [6, 4, 10, 8], "texture": "#mount"},
+        "west": {"uv": [6, 4, 10, 8], "texture": "#mount"},
+        "east": {"uv": [6, 4, 10, 8], "texture": "#mount"}
+      }}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:graphite", "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 6 } }] }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:blueprint_carbon_heat_shield" }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:blueprint_tracking_solar_panel" }] },
+    { "rolls": { "type": "minecraft:uniform", "min": 3, "max": 5 }, "entries": [{ "type": "minecraft:item", "name": "beyondthecosmos:graphite", "weight": 10, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 8 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:carbon_fibre", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 4 } }] }, { "type": "minecraft:item", "name": "beyondthecosmos:heat_shield", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 4 } }] }, { "type": "minecraft:item", "name": "minecraft:glass", "weight": 4, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 6 } }] }] },
+    { "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "minecraft:written_book", "functions": [
+    { "function": "minecraft:set_book_cover", "title": "Caloris Observatory log", "author": "Prof. A. Lindqvist", "generation": 2 },
+    { "function": "minecraft:set_written_book_pages", "pages": [{ "translate": "log.beyondthecosmos.scorched_observatory.1" }, { "translate": "log.beyondthecosmos.scorched_observatory.2" }, { "translate": "log.beyondthecosmos.scorched_observatory.3" }], "mode": "replace_all" }
+  ] }] }
+  ],
+  "random_sequence": "beyondthecosmos:chests/scorched_observatory"
+}

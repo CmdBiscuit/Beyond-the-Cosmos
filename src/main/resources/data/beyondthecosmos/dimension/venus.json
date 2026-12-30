@@ -1,0 +1,16 @@
+{
+  "type": "beyondthecosmos:venus",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "beyondthecosmos:venus",
+      "plains": "beyondthecosmos:venus_plains",
+      "highlands": "beyondthecosmos:venus_highlands",
+      "mountains": "beyondthecosmos:venus_mountains",
+      "lava_fields": "beyondthecosmos:venus_lava_fields",
+      "volcanoes": "beyondthecosmos:venus_volcanoes",
+      "rifts": "beyondthecosmos:venus_rifts"
+    },
+    "settings": "beyondthecosmos:venus"
+  }
+}

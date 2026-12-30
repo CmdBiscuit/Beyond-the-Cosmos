@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "beyondthecosmos:block/small_landing_strut" },
+    "facing=east": { "model": "beyondthecosmos:block/small_landing_strut", "y": 90 },
+    "facing=south": { "model": "beyondthecosmos:block/small_landing_strut", "y": 180 },
+    "facing=west": { "model": "beyondthecosmos:block/small_landing_strut", "y": 270 },
+    "facing=down": { "model": "beyondthecosmos:block/small_landing_strut", "x": 90 },
+    "facing=up": { "model": "beyondthecosmos:block/small_landing_strut", "x": 270 }
+  }
+}

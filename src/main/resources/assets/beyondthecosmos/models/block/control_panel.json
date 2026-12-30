@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/control_panel_side",
+    "front": "beyondthecosmos:block/control_panel_front",
+    "side": "beyondthecosmos:block/control_panel_side",
+    "riser_side": "beyondthecosmos:block/control_panel_riser_side",
+    "desk": "beyondthecosmos:block/control_panel_desk",
+    "gauge": "beyondthecosmos:block/control_panel_gauge",
+    "riser_top": "beyondthecosmos:block/control_panel_riser_top",
+    "bottom": "beyondthecosmos:block/control_panel_bottom",
+    "button": "beyondthecosmos:block/control_panel_button"
+  },
+  "elements": [
+    {
+      "__comment": "The cabinet, its desk on top (the player stands north of it).",
+      "from": [0, 0, 0], "to": [16, 9, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 9], "texture": "#front", "cullface": "north" },
+        "south": { "uv": [0, 0, 16, 9], "texture": "#side", "cullface": "south" },
+        "east": { "uv": [0, 0, 16, 9], "texture": "#side", "cullface": "east" },
+        "west": { "uv": [0, 0, 16, 9], "texture": "#side", "cullface": "west" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#desk" },
+        "down": { "uv": [0, 0, 16, 16], "texture": "#bottom", "cullface": "down" }
+      }
+    },
+    {
+      "__comment": "The gauge board along the back of the desk.",
+      "from": [0, 9, 10], "to": [16, 16, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 7], "texture": "#gauge" },
+        "south": { "uv": [0, 0, 16, 7], "texture": "#riser_side", "cullface": "south" },
+        "east": { "uv": [0, 8, 6, 15], "texture": "#riser_side", "cullface": "east" },
+        "west": { "uv": [0, 8, 6, 15], "texture": "#riser_side", "cullface": "west" },
+        "up": { "uv": [0, 0, 16, 6], "texture": "#riser_top" }
+      }
+    },
+    {
+      "__comment": "The ignition button.",
+      "from": [3, 9, 4], "to": [6, 10, 7],
+      "faces": {
+        "north": { "uv": [0, 0, 3, 1], "texture": "#button" },
+        "south": { "uv": [0, 0, 3, 1], "texture": "#button" },
+        "east": { "uv": [0, 0, 3, 1], "texture": "#button" },
+        "west": { "uv": [0, 0, 3, 1], "texture": "#button" },
+        "up": { "uv": [0, 0, 3, 3], "texture": "#button" }
+      }
+    }
+  ]
+}

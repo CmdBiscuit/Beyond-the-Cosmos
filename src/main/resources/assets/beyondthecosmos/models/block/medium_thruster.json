@@ -1,0 +1,171 @@
+{
+  "__comment": "Written by tools/EngineModelMaker.java.",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "beyondthecosmos:block/medium_thruster_plate",
+    "body": "beyondthecosmos:block/medium_thruster_body",
+    "inner": "beyondthecosmos:block/medium_thruster_inner",
+    "throat": "beyondthecosmos:block/medium_thruster_throat",
+    "plate": "beyondthecosmos:block/medium_thruster_plate",
+    "back": "beyondthecosmos:block/medium_thruster_back",
+    "pump": "beyondthecosmos:block/medium_thruster_pump"
+  },
+  "elements": [
+    {
+      "__comment": "The mount, against the craft.",
+      "from": [1, 1, 14], "to": [15, 15, 16],
+      "faces": {
+        "north": { "uv": [1, 1, 15, 15], "texture": "#plate" },
+        "south": { "uv": [1, 1, 15, 15], "texture": "#back", "cullface": "south" },
+        "east": { "uv": [1, 14.667, 15, 16], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [1, 14.667, 15, 16], "rotation": 270, "texture": "#body" },
+        "up": { "uv": [1, 14.667, 15, 16], "texture": "#body" },
+        "down": { "uv": [1, 16, 15, 14.667], "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "The combustion chamber, titanium.",
+      "from": [4, 4, 8], "to": [12, 12, 14],
+      "faces": {
+        "north": { "uv": [7, 8, 8, 9], "texture": "#body" },
+        "east": { "uv": [4, 10.667, 12, 14.667], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [4, 10.667, 12, 14.667], "rotation": 270, "texture": "#body" },
+        "up": { "uv": [4, 10.667, 12, 14.667], "texture": "#body" },
+        "down": { "uv": [4, 14.667, 12, 10.667], "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "A turbopump on the chamber's side.",
+      "from": [11, 9, 9], "to": [14, 13, 13],
+      "faces": {
+        "east": { "uv": [3, 11.333, 7, 14], "rotation": 90, "texture": "#pump" },
+        "west": { "uv": [9, 11.333, 13, 14], "rotation": 270, "texture": "#pump" },
+        "up": { "uv": [11, 11.333, 14, 14], "texture": "#pump" },
+        "down": { "uv": [11, 14, 14, 11.333], "texture": "#pump" },
+        "north": { "uv": [0, 8, 3, 12], "texture": "#pump" },
+        "south": { "uv": [0, 8, 3, 12], "texture": "#pump" }
+      }
+    },
+    {
+      "__comment": "The throat.",
+      "from": [5, 5, 6], "to": [11, 11, 8],
+      "faces": {
+        "east": { "uv": [5, 9.333, 11, 10.667], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [5, 9.333, 11, 10.667], "rotation": 270, "texture": "#body" },
+        "up": { "uv": [5, 9.333, 11, 10.667], "texture": "#body" },
+        "down": { "uv": [5, 10.667, 11, 9.333], "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "The bell's first step.",
+      "from": [4, 4, 4], "to": [12, 12, 6],
+      "faces": {
+        "south": { "uv": [7, 6, 8, 7], "texture": "#body" },
+        "east": { "uv": [4, 8, 12, 9.333], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [4, 8, 12, 9.333], "rotation": 270, "texture": "#body" },
+        "up": { "uv": [4, 8, 12, 9.333], "texture": "#body" },
+        "down": { "uv": [4, 9.333, 12, 8], "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "The bell's second step; its north face is the floor inside, round the throat's opening.",
+      "from": [3, 3, 0], "to": [13, 13, 4],
+      "faces": {
+        "south": { "uv": [7, 5, 8, 6], "texture": "#body" },
+        "north": { "uv": [3, 3, 13, 13], "texture": "#throat" },
+        "east": { "uv": [3, 5.333, 13, 8], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [3, 5.333, 13, 8], "rotation": 270, "texture": "#body" },
+        "up": { "uv": [3, 5.333, 13, 8], "texture": "#body" },
+        "down": { "uv": [3, 8, 13, 5.333], "texture": "#body" }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its west wall.",
+      "from": [2, 2, -4], "to": [3, 14, 0],
+      "faces": {
+        "west": { "uv": [2, 2.667, 14, 5.333], "rotation": 270, "texture": "#body" },
+        "east": { "uv": [2, 2.667, 14, 5.333], "rotation": 90, "texture": "#inner" },
+        "up": { "uv": [2, 2.667, 3, 5.333], "texture": "#body" },
+        "down": { "uv": [2, 5.333, 3, 2.667], "texture": "#body" },
+        "south": { "uv": [7, 4, 8, 5], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner" }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its east wall.",
+      "from": [13, 2, -4], "to": [14, 14, 0],
+      "faces": {
+        "east": { "uv": [2, 2.667, 14, 5.333], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [2, 2.667, 14, 5.333], "rotation": 270, "texture": "#inner" },
+        "up": { "uv": [13, 2.667, 14, 5.333], "texture": "#body" },
+        "down": { "uv": [13, 5.333, 14, 2.667], "texture": "#body" },
+        "south": { "uv": [7, 4, 8, 5], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner" }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its bottom wall.",
+      "from": [3, 2, -4], "to": [13, 3, 0],
+      "faces": {
+        "down": { "uv": [3, 5.333, 13, 2.667], "texture": "#body" },
+        "up": { "uv": [3, 2.667, 13, 5.333], "texture": "#inner" },
+        "south": { "uv": [7, 4, 8, 5], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner" }
+      }
+    },
+    {
+      "__comment": "The bell's third step, hollow: its top wall.",
+      "from": [3, 13, -4], "to": [13, 14, 0],
+      "faces": {
+        "up": { "uv": [3, 2.667, 13, 5.333], "texture": "#body" },
+        "down": { "uv": [3, 5.333, 13, 2.667], "texture": "#inner" },
+        "south": { "uv": [7, 4, 8, 5], "texture": "#body" },
+        "north": { "uv": [0, 9, 1, 10], "texture": "#inner" }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its west wall.",
+      "from": [0, 0, -8], "to": [1, 16, -4],
+      "faces": {
+        "west": { "uv": [0, 0, 16, 2.667], "rotation": 270, "texture": "#body" },
+        "east": { "uv": [0, 0, 16, 2.667], "rotation": 90, "texture": "#inner" },
+        "up": { "uv": [0, 0, 1, 2.667], "texture": "#body" },
+        "down": { "uv": [0, 2.667, 1, 0], "texture": "#body" },
+        "south": { "uv": [7, 2, 8, 3], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner" }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its east wall.",
+      "from": [15, 0, -8], "to": [16, 16, -4],
+      "faces": {
+        "east": { "uv": [0, 0, 16, 2.667], "rotation": 90, "texture": "#body" },
+        "west": { "uv": [0, 0, 16, 2.667], "rotation": 270, "texture": "#inner" },
+        "up": { "uv": [15, 0, 16, 2.667], "texture": "#body" },
+        "down": { "uv": [15, 2.667, 16, 0], "texture": "#body" },
+        "south": { "uv": [7, 2, 8, 3], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner" }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its bottom wall.",
+      "from": [1, 0, -8], "to": [15, 1, -4],
+      "faces": {
+        "down": { "uv": [1, 2.667, 15, 0], "texture": "#body" },
+        "up": { "uv": [1, 0, 15, 2.667], "texture": "#inner" },
+        "south": { "uv": [7, 2, 8, 3], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner" }
+      }
+    },
+    {
+      "__comment": "The bell's rim, hollow: its top wall.",
+      "from": [1, 15, -8], "to": [15, 16, -4],
+      "faces": {
+        "up": { "uv": [1, 0, 15, 2.667], "texture": "#body" },
+        "down": { "uv": [1, 2.667, 15, 0], "texture": "#inner" },
+        "south": { "uv": [7, 2, 8, 3], "texture": "#body" },
+        "north": { "uv": [0, 8, 1, 9], "texture": "#inner" }
+      }
+    }
+  ]
+}

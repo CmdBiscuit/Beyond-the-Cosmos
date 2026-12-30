@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,burning=false": { "model": "beyondthecosmos:block/fusion_torch" },
+    "facing=east,burning=false": { "model": "beyondthecosmos:block/fusion_torch", "y": 90 },
+    "facing=south,burning=false": { "model": "beyondthecosmos:block/fusion_torch", "y": 180 },
+    "facing=west,burning=false": { "model": "beyondthecosmos:block/fusion_torch", "y": 270 },
+    "facing=down,burning=false": { "model": "beyondthecosmos:block/fusion_torch", "x": 90 },
+    "facing=up,burning=false": { "model": "beyondthecosmos:block/fusion_torch", "x": 270 },
+    "facing=north,burning=true": { "model": "beyondthecosmos:block/fusion_torch_lit" },
+    "facing=east,burning=true": { "model": "beyondthecosmos:block/fusion_torch_lit", "y": 90 },
+    "facing=south,burning=true": { "model": "beyondthecosmos:block/fusion_torch_lit", "y": 180 },
+    "facing=west,burning=true": { "model": "beyondthecosmos:block/fusion_torch_lit", "y": 270 },
+    "facing=down,burning=true": { "model": "beyondthecosmos:block/fusion_torch_lit", "x": 90 },
+    "facing=up,burning=true": { "model": "beyondthecosmos:block/fusion_torch_lit", "x": 270 }
+  }
+}

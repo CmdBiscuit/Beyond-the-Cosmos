@@ -1,0 +1,8 @@
+{
+  "type": "beyondthecosmos:lost_mission",
+  "biomes": "#beyondthecosmos:has_structure/cryobot_station",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "mission": "cryobot_station"
+}
